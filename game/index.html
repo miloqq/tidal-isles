@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes">
+<title>潮汐邮局 · 借光送信</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="mail" viewBox="0 0 64 48">
+<path d="M2 14h21M6 22h12M11 30h9" stroke="#88decb" stroke-width="4" stroke-linecap="round"/>
+<g transform="rotate(-12,39,23)"><rect x="17" y="6" width="43" height="33" rx="6" fill="#fff5d5" stroke="#122e3c" stroke-width="3"/><path d="M19 11l20 14 19-14" stroke="#e4ab5a" fill="none" stroke-width="3"/><path d="M22 35l12-12m11 0 11 12" stroke="#e4ab5a" stroke-width="2"/><circle cx="39" cy="24" r="6.5" fill="#f35f43"/><path d="M39 20l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z" fill="#fff"/></g></symbol>
+<symbol id="token" viewBox="0 0 32 36"><rect x="2" y="2" width="28" height="32" rx="3" fill="#ffdb7d" stroke="#a4632b" stroke-width="2"/><rect x="6" y="6" width="20" height="24" rx="1" fill="#ef7745" stroke="#fff4c0"/><path d="M16 9l2.8 6.1 6.4 1-4.9 4.5 1.2 6.4-5.5-3.1-5.5 3.1 1.2-6.4-4.9-4.5 6.4-1Z" fill="#fff6ae"/></symbol>
+<symbol id="spin" viewBox="0 0 24 24"><path d="M4 13a8 8 0 1 0 2-6L3 10m0-6v6h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="beam" viewBox="0 0 24 24"><path d="M2 20h20M3 5l9 15 9-15m-4 1 4-1v4M12 3v3m0 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="fish" viewBox="0 0 90 84"><g stroke="#113949" stroke-width="3.3" stroke-linejoin="round">
+<path fill="#f4973d" d="M20 42Q3 25 4 41l2 9Q-2 68 23 55"/><path fill="#e98337" d="M31 19Q28 1 46 12L55 22"/>
+<path fill="#ffbb55" d="M16 56Q5 29 36 19Q74 9 81 39Q88 67 52 73Q25 76 16 56Z"/>
+<path fill="#fff0bd" stroke="none" d="M21 57Q45 44 79 48Q78 69 48 72Q29 73 21 57"/>
+<path fill="#ef8f38" d="M29 45Q6 58 26 61Q36 59 38 51"/>
+<circle cx="46" cy="39" r="4" fill="#163249"/><circle cx="69" cy="36" r="4" fill="#163249"/>
+<path d="M55 45q5 7 9-1" fill="none" stroke-linecap="round"/>
+<path d="M31 22Q29 5 56 5Q64 8 64 20Z" fill="#e8573c"/><path fill="#2a7580" d="M30 22Q72 12 74 21Q59 26 30 26Z"/></g><circle cx="52" cy="13" r="3" fill="#ffdc72"/><circle cx="46" cy="38" r="1.7" fill="#fff"/><circle cx="70" cy="35" r="1.7" fill="#fff"/><ellipse cx="42" cy="48" rx="6" ry="3" fill="#f5865d"/><ellipse cx="73" cy="44" rx="5" ry="3" fill="#f5865d"/></symbol>
+</defs></svg>
+<main>
+<header>
+<div class="brand"><svg><use href="#mail"/></svg>潮汐邮局</div>
+<nav id="map" aria-label="切换航段"></nav>
+<div class="topright"><button id="collection" title="收藏册"><svg><use href="#token"/></svg><span id="score">0/4</span></button><button id="help" class="round" aria-label="玩法帮助">?</button></div>
+</header>
+<section class="board">
+<div class="task"><small id="stage"></small><b id="name"></b><span id="objective"></span></div>
+<div class="utility"><button id="guide" title="显示法线" aria-pressed="false"><svg><use href="#beam"/></svg>法线</button><button id="reset" class="round" title="重新开始本关" aria-label="重置本关"><svg><use href="#spin"/></svg></button></div>
+<canvas tabindex="0" aria-label="海图：点击镜子旋转，或拖动镜面。方向键左右转镜，上下切换镜子，空格发信。"></canvas>
+<div id="callout" hidden></div>
+</section>
+<div class="dock">
+<div class="crew"><svg><use href="#fish"/></svg><div><b>阿泡 <i>·</i> <span id="status">见习领航员</span></b><p id="talk" aria-live="polite"></p></div></div>
+<div class="controls">
+<div class="dial"><button id="ccw" aria-label="逆时针转镜"><svg><use href="#spin"/></svg></button><button id="swap" title="切换镜子">转镜</button><button id="cw" aria-label="顺时针转镜"><svg><use href="#spin"/></svg></button></div>
+<button id="fire" class="cta"><svg><use href="#mail"/></svg>寄出光信</button>
+</div></div>
+<footer><span id="tips">点镜子或拖动镜面 · ← → 转镜 · 空格寄信</span><button id="hint">需要引航？</button></footer>
+</main>
+<dialog id="panel" aria-labelledby="heading"><div id="paper"><button class="close" id="close" aria-label="关闭">×</button><div id="mark"></div><h2 id="heading"></h2><div id="copy"></div><div id="actions"></div></div></dialog>
+<script src="optics.js"></script>
+<script src="art.js"></script>
+<script src="play.js"></script>
+</body></html>

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "CN1",
+    "subject": "语文",
+    "term": "上册",
+    "edition": "统编版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4f64356a-8df7-4579-9400-e32c9a7f6718&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_9670ad85cc6115505caf/standards",
+    "sourceFile": "human-sources.md",
+    "platformUpdated": "2026-08-18"
+  },
+  {
+    "id": "CN2",
+    "subject": "语文",
+    "term": "下册",
+    "edition": "统编版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8f907d12-14b5-44ba-b042-0ffbc46e085b&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_0e9836d1d9ca6a6760c0/standards",
+    "sourceFile": "human-sources.md",
+    "platformUpdated": "2026-03-03"
+  },
+  {
+    "id": "MA1",
+    "subject": "数学",
+    "term": "上册",
+    "edition": "人教版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_a8de7020a4602b4d0f3f/standards",
+    "sourceFile": "stem-sources.md",
+    "platformUpdated": "2026-08-18"
+  },
+  {
+    "id": "MA2",
+    "subject": "数学",
+    "term": "下册",
+    "edition": "人教版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_f8159854e52a9dd85942/standards",
+    "sourceFile": "stem-sources.md",
+    "platformUpdated": "2026-03-11"
+  },
+  {
+    "id": "EN1",
+    "subject": "英语",
+    "term": "上册",
+    "edition": "人教版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_46a4e4df6fd1edee4185/standards",
+    "sourceFile": "human-sources.md",
+    "platformUpdated": "2026-08-19"
+  },
+  {
+    "id": "EN2",
+    "subject": "英语",
+    "term": "下册",
+    "edition": "人教版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_1684bcee616768e03a75/standards",
+    "sourceFile": "human-sources.md",
+    "platformUpdated": "2026-03-02"
+  },
+  {
+    "id": "PH1",
+    "subject": "物理",
+    "term": "上册",
+    "edition": "人教版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_f0de8cbbeb88661f44d6/standards",
+    "sourceFile": "stem-sources.md",
+    "platformUpdated": "2026-08-18"
+  },
+  {
+    "id": "PH2",
+    "subject": "物理",
+    "term": "下册",
+    "edition": "人教版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_d5ca89ccc00d3103a7f8/standards",
+    "sourceFile": "stem-sources.md",
+    "platformUpdated": "2026-03-02"
+  },
+  {
+    "id": "GE1",
+    "subject": "地理",
+    "term": "上册",
+    "edition": "人教版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_a7fe299869b84f655a87/standards",
+    "sourceFile": "world-sources.md",
+    "platformUpdated": "2026-08-18"
+  },
+  {
+    "id": "GE2",
+    "subject": "地理",
+    "term": "下册",
+    "edition": "人教版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_b4de49a3e2e59c9c76bf/standards",
+    "sourceFile": "world-sources.md",
+    "platformUpdated": "2026-03-04"
+  },
+  {
+    "id": "CI1",
+    "subject": "道德与法治",
+    "term": "上册",
+    "edition": "统编版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29b928-d6da-4131-a69e-4c54941f7651&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_a179ac6ae22f126e6f2d/standards",
+    "sourceFile": "human-sources.md",
+    "platformUpdated": "2026-08-18"
+  },
+  {
+    "id": "CI2",
+    "subject": "道德与法治",
+    "term": "下册",
+    "edition": "统编版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f1db2a19-2513-4626-8e6c-275cf549bdf2&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_b5d06c0cc6e45c5b276f/standards",
+    "sourceFile": "human-sources.md",
+    "platformUpdated": "2026-03-05"
+  },
+  {
+    "id": "HI1",
+    "subject": "中国历史",
+    "term": "上册",
+    "edition": "统编版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c1becbb7-300c-4ded-9310-f4444788b998&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_2860489fc83ddeb6cec5/standards",
+    "sourceFile": "world-sources.md",
+    "platformUpdated": "2026-08-18"
+  },
+  {
+    "id": "HI2",
+    "subject": "中国历史",
+    "term": "下册",
+    "edition": "统编版",
+    "publisher": "人民教育出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.kebiao.org/textbooks/ed_b66d9cd988b5b0bf54cf/standards",
+    "sourceFile": "world-sources.md",
+    "platformUpdated": "2026-03-04"
+  },
+  {
+    "id": "BI1",
+    "subject": "生物学",
+    "term": "上册",
+    "edition": "北师大版",
+    "publisher": "北京师范大学出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4ed36fa7-9b13-4d7c-bb68-fcb5cb02a98c&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.renjiaoshe.com/jiaocai/3473.html",
+    "sourceFile": "world-sources.md",
+    "platformUpdated": "2026-08-18"
+  },
+  {
+    "id": "BI2",
+    "subject": "生物学",
+    "term": "下册",
+    "edition": "北师大版",
+    "publisher": "北京师范大学出版社",
+    "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a6f48c49-5655-4938-b905-299c7f26ecc4&catalogType=tchMaterial&subCatalog=dzjc",
+    "directory": "https://www.51jiaoxi.com/sw/tb_b3002378/",
+    "sourceFile": "world-sources.md",
+    "platformUpdated": "2026-03-02"
+  }
+]

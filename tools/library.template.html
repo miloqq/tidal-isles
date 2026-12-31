@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮汐邮局 · 八年级知识图鉴</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#153a3d;font:15px/1.65 "PingFang SC","Microsoft YaHei",sans-serif}button,input,select{color:inherit;font:inherit;cursor:pointer}input{cursor:text}a{color:#026d64;text-underline-offset:4px}button,a,input,select{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ee9e47}button{border:none;background:none;padding:0;text-align:left}header{color:#fff7d9;background:#123d42;border-bottom:5px solid #e8ad57}.bound{width:min(1210px,93%);margin:auto}header .bound{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:12px}h1{font-size:clamp(23px,3vw,32px);line-height:1.2;margin:5px 0 7px;font-family:"Songti SC",serif}header small{color:#a7dbcb;letter-spacing:1px}#count{font-size:14px;color:#c0e0d6}header a{display:inline-flex;align-items:center;gap:8px;background:#ffe5a0;color:#153a3d;text-decoration:none;font-weight:bold;border-radius:20px;padding:8px 18px;white-space:nowrap}nav,.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav{padding:22px 0 12px}nav button{padding:6px 15px;border:1px solid #cfdcd5;border-radius:22px;background:#fff}nav button[aria-pressed=true],nav button:hover{background:#087667;color:#fff;border-color:#087667}.filters input,.filters select{background:#fff;border:1px solid #cfdcd5;border-radius:9px;padding:9px 10px;min-width:0}.filters input{flex:1;min-width:175px}.filters button{padding:8px;color:#067360}section{display:grid;grid-template-columns:34% 1fr;gap:18px;margin:17px auto}aside,article{background:#fff;border:1px solid #d6dfd8;border-radius:16px;min-width:0}aside{align-self:start;overflow:hidden}#list{max-height:68vh;overflow:auto}#list button{display:block;width:100%;padding:12px 19px;border-top:1px solid #edf0ea;border-left:4px solid transparent}#list button:hover{background:#f9f8ef}#list button.on{background:#e5f4ed;border-left:4px solid #00836e}#list b{display:block;font-size:16px}#list small,.eyebrow,footer,aside p{font-size:13px;color:#547474}aside p{margin:10px 19px}article{padding:clamp(16px,3vw,32px);align-self:start}h2{font-size:26px;margin:6px 0 12px;line-height:1.4}p{margin:6px 0 12px}article h3{margin:16px 0 0;font-size:15px;color:#006953}.lead{font-size:17px;background:#f5f4ed;border-radius:12px;padding:14px 18px}.tag,.chip{font-size:13px;padding:4px 10px;border-radius:6px;background:#ddf0eb;color:#09675b;display:inline-block;margin:2px 6px 3px 0}.chip{border:1px solid #b2d8ca;background:#fff}.chip:hover{background:#def6ec}article .sub{padding-top:14px;margin-top:18px;border-top:1px dashed #bbd0c6;color:#4a6868;font-size:14px}article a{margin-right:15px;display:inline-block}.route{border-left:3px solid #e9b558;padding-left:14px;margin-top:14px}footer{margin-bottom:20px}footer a{margin-right:10px}#nothing{padding:16px}strong{font-weight:620}.code{font:13px ui-monospace,Menlo,monospace;color:#867045}
+@media(max-width:780px){section{grid-template-columns:1fr}#list{max-height:210px}#list button{padding:8px 14px}nav{gap:6px;padding-top:12px}nav button{font-size:14px;padding:5px 10px}header .bound{padding:14px 0}header a{font-size:13px;padding:7px 12px}#count{font-size:12px}.filters{gap:6px}.filters input{flex-basis:100%}.filters select{font-size:14px;padding:6px}h2{font-size:21px}}
+</style>
+<header><div class="bound"><div><small>潮汐邮局　/　设计资料库</small><h1>八年级知识图鉴</h1><div id="count"></div></div><a href="潮汐邮局.html">试玩 · 借光送信 ↗</a></div></header>
+<main class="bound">
+<nav aria-label="按学科筛选" id="subjects"></nav>
+<div class="filters">
+<input id="search" type="search" placeholder="搜索知识点、章节、编号或玩法，例如：反射" aria-label="关键词">
+<select id="term" aria-label="册次"><option value="">上下册</option><option>上册</option><option>下册</option></select>
+<select id="mode" aria-label="玩法"><option value="">所有玩法</option></select>
+<select id="diff" aria-label="难度"><option value="">所有难度</option><option value="1">初探</option><option value="2">应用</option><option value="3">综合</option></select>
+<select id="mission" aria-label="按任务线筛选"><option value="">所有任务线</option></select>
+<button id="clear" type="button">重置</button>
+</div>
+<section><aside><p id="stat" aria-live="polite"></p><div id="list"></div></aside><article id="detail" aria-live="polite"></article></section>
+<footer>这是关卡设计资料，不是孩子在游戏中要阅读的题库。难度为设计估计，迁移行为是待验证的观察指标。来源按册关联，章节导航为辅助资料，非官方逐条认证。<br>
+<a href="knowledge/知识点.csv">导出表格</a><a href="knowledge/library.json">查看 JSON</a><a href="docs/游戏设计.md">游戏设计</a><a href="docs/学年蓝图.md">学年蓝图</a><a href="knowledge/学年覆盖审计.csv">学年覆盖审计</a><a href="docs/调研与验证.md">调研与验证</a></footer>
+</main>
+<script type="application/json" id="records">@@DATA@@</script>
+<script>
+const $=s=>document.getElementById(s),data=JSON.parse($('records').textContent);
+const books=Object.fromEntries(data.books.map(b=>[b.id,b])),idx=Object.fromEntries(data.points.map(p=>[p.id,p]));
+const label=['','初探','应用','综合'],esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let current=idx[location.hash.slice(1)]?location.hash.slice(1):'PH1-11',subject='',filtered=[];
+$('count').textContent='湛江 · 8 科 16 册 · '+data.points.length+' 个精选知识点 · '+data.routes.length+' 条任务线';
+const subjects=[...new Set(data.books.map(b=>b.subject))];
+$('subjects').innerHTML=['',...subjects].map(s=>'<button data-sub="'+s+'">'+(s||'全部学科')+'</button>').join('');
+for(let m of new Set(data.points.map(p=>p.mode)))$('mode').add(new Option(m,m))
+for(let r of data.routes)$('mission').add(new Option(r.id+' '+r.name,r.id))
+function clearAll(){subject='';for(const id of ['search','term','mode','diff','mission'])$(id).value=''}
+function chip(id){return '<button class="chip" data-goto="'+id+'">'+esc(idx[id].name)+' ↗</button>'}
+function show(id,scroll=false){
+current=id;for(let el of $('list').children)el.classList.toggle('on',el.dataset.id===id);
+let p=idx[id],det=$('detail');
+ if(!p){det.innerHTML='<h2>没有匹配项</h2><p>换一个关键词或重置筛选条件。</p>';return}
+let b=books[p.book],routes=data.routes.filter(r=>r.points.includes(id)),next=data.points.filter(x=>x.requires.includes(id));
+let html='<div class="eyebrow"><span class="code">'+id+'</span>　'+b.edition+' · '+b.subject+'八年级'+b.term+'　/　'+esc(p.section)+'</div><h2>'+esc(p.name)+'</h2><span class="tag">'+p.mode+'</span><span class="tag">'+label[p.difficulty]+'</span><p class="lead">'+esc(p.principle)+'</p>';
+for(const [title,key] of [['在游戏里做什么','action'],['错误怎样显现','feedback'],['换个环境，看什么行为','transfer']])html+='<h3>'+title+'</h3><p>'+esc(p[key])+'</p>';
+html+='<div class="sub">先备经验：'+esc(p.prerequisite)+'<br>'+(p.requires.length?'先修：'+p.requires.map(chip).join(''):'')+(next.length?'<div>后续：'+next.map(x=>chip(x.id)).join('')+'</div>':'')+'</div>';
+for(let r of routes)html+='<div class="route"><strong>'+esc(r.name)+'</strong>　<small>'+esc(r.state)+'</small><p>'+esc(r.goal)+' '+esc(r.loop)+'</p><p>变式：'+esc(r.transfer)+'</p>'+r.points.filter(k=>k!==id).map(chip).join('')+(r.id==='R01'?'<a href="潮汐邮局.html">打开试玩 ↗</a>':'')+'</div>';
+html+='<div class="sub">'+b.publisher+' · 按 2022 年版课标修订<br><a target="_blank" rel="noopener" href="'+esc(b.official)+'">国家平台 ↗</a><a target="_blank" rel="noopener" href="'+esc(b.directory)+'">辅助目录 ↗</a><a href="knowledge/'+b.sourceFile+'">分科核对说明</a><a href="#'+id+'">本条定位链接</a></div>';
+det.innerHTML=html;
+if(scroll&&matchMedia('(max-width:780px)').matches)det.scrollIntoView({block:'start'})
+}
+function filter(reveal=false){
+let q=$('search').value.toLowerCase().trim().split(/\s+/);
+filtered=data.points.filter(p=>{let b=books[p.book];if(subject&&b.subject!==subject||$('term').value&&b.term!==$('term').value||$('mode').value&&p.mode!==$('mode').value||$('diff').value&&p.difficulty!=$('diff').value)return false;let txt=[b.subject,b.term,b.edition,...Object.values(p)].join(' ').toLowerCase();return q.every(s=>txt.includes(s))})
+for(const el of $('subjects').children)el.setAttribute('aria-pressed',el.dataset.sub===subject);
+ const route=data.routes.find(r=>r.id===$('mission').value);
+ if(route)filtered=route.points.map(id=>idx[id]).filter(p=>filtered.includes(p));
+ $('stat').textContent='匹配 '+filtered.length+' / '+data.points.length+' 项';
+$('list').innerHTML=filtered.map(p=>'<button data-id="'+p.id+'"><small>'+books[p.book].subject+' · '+books[p.book].term+'　'+p.id+'　'+p.mode+'</small><b>'+esc(p.name)+'</b></button>').join('');
+if(!filtered.some(p=>p.id===current))current=filtered[0]?.id;
+show(current,reveal);
+const on=$('list').querySelector('.on');$('list').scrollTop=on?on.offsetTop-$('list').offsetTop-80:0
+}
+$('subjects').onclick=e=>{if(e.target.dataset.sub!==undefined){subject=e.target.dataset.sub;filter()}};
+for(let id of ['term','mode','diff','search'])$(id).oninput=()=>filter();
+$('mission').onchange=()=>{const id=$('mission').value;clearAll();$('mission').value=id;current=data.routes.find(r=>r.id===id)?.points[0]||'PH1-11';filter()};
+$('clear').onclick=()=>{clearAll();filter()};
+$('list').onclick=e=>{let b=e.target.closest('button');if(b)show(b.dataset.id,true)};
+$('detail').onclick=e=>{if(e.target.dataset.goto){clearAll();current=e.target.dataset.goto;filter(true)}};
+window.onhashchange=()=>{if(idx[location.hash.slice(1)]){clearAll();current=location.hash.slice(1);filter(true)}};
+filter();
+</script>
+</html>

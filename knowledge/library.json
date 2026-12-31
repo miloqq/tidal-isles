@@ -1,0 +1,4091 @@
+{
+  "schema": 1,
+  "grade": 8,
+  "standard": "2022年版课标修订",
+  "asOf": "2026-12-31",
+  "scope": "湛江教材候选，精选概念与游戏化草案，非逐页摘录，未做学生实测。",
+  "books": [
+    {
+      "id": "CN1",
+      "subject": "语文",
+      "term": "上册",
+      "edition": "统编版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4f64356a-8df7-4579-9400-e32c9a7f6718&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_9670ad85cc6115505caf/standards",
+      "sourceFile": "human-sources.md",
+      "platformUpdated": "2026-08-18",
+      "count": 12
+    },
+    {
+      "id": "CN2",
+      "subject": "语文",
+      "term": "下册",
+      "edition": "统编版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8f907d12-14b5-44ba-b042-0ffbc46e085b&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_0e9836d1d9ca6a6760c0/standards",
+      "sourceFile": "human-sources.md",
+      "platformUpdated": "2026-03-03",
+      "count": 12
+    },
+    {
+      "id": "MA1",
+      "subject": "数学",
+      "term": "上册",
+      "edition": "人教版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_a8de7020a4602b4d0f3f/standards",
+      "sourceFile": "stem-sources.md",
+      "platformUpdated": "2026-08-18",
+      "count": 20
+    },
+    {
+      "id": "MA2",
+      "subject": "数学",
+      "term": "下册",
+      "edition": "人教版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e91a6f80-2a9a-4452-a47e-b9ec164156ff&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_f8159854e52a9dd85942/standards",
+      "sourceFile": "stem-sources.md",
+      "platformUpdated": "2026-03-11",
+      "count": 20
+    },
+    {
+      "id": "EN1",
+      "subject": "英语",
+      "term": "上册",
+      "edition": "人教版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_46a4e4df6fd1edee4185/standards",
+      "sourceFile": "human-sources.md",
+      "platformUpdated": "2026-08-19",
+      "count": 12
+    },
+    {
+      "id": "EN2",
+      "subject": "英语",
+      "term": "下册",
+      "edition": "人教版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=467816b8-e76c-43fc-afc7-91638f97dba8&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_1684bcee616768e03a75/standards",
+      "sourceFile": "human-sources.md",
+      "platformUpdated": "2026-03-02",
+      "count": 12
+    },
+    {
+      "id": "PH1",
+      "subject": "物理",
+      "term": "上册",
+      "edition": "人教版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_f0de8cbbeb88661f44d6/standards",
+      "sourceFile": "stem-sources.md",
+      "platformUpdated": "2026-08-18",
+      "count": 20
+    },
+    {
+      "id": "PH2",
+      "subject": "物理",
+      "term": "下册",
+      "edition": "人教版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_d5ca89ccc00d3103a7f8/standards",
+      "sourceFile": "stem-sources.md",
+      "platformUpdated": "2026-03-02",
+      "count": 20
+    },
+    {
+      "id": "GE1",
+      "subject": "地理",
+      "term": "上册",
+      "edition": "人教版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4e916d49-8495-4606-9a97-672ba6489eb8&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_a7fe299869b84f655a87/standards",
+      "sourceFile": "world-sources.md",
+      "platformUpdated": "2026-08-18",
+      "count": 15
+    },
+    {
+      "id": "GE2",
+      "subject": "地理",
+      "term": "下册",
+      "edition": "人教版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f02521c3-69db-4125-ab18-16e2232863ea&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_b4de49a3e2e59c9c76bf/standards",
+      "sourceFile": "world-sources.md",
+      "platformUpdated": "2026-03-04",
+      "count": 15
+    },
+    {
+      "id": "CI1",
+      "subject": "道德与法治",
+      "term": "上册",
+      "edition": "统编版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29b928-d6da-4131-a69e-4c54941f7651&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_a179ac6ae22f126e6f2d/standards",
+      "sourceFile": "human-sources.md",
+      "platformUpdated": "2026-08-18",
+      "count": 12
+    },
+    {
+      "id": "CI2",
+      "subject": "道德与法治",
+      "term": "下册",
+      "edition": "统编版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f1db2a19-2513-4626-8e6c-275cf549bdf2&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_b5d06c0cc6e45c5b276f/standards",
+      "sourceFile": "human-sources.md",
+      "platformUpdated": "2026-03-05",
+      "count": 12
+    },
+    {
+      "id": "HI1",
+      "subject": "中国历史",
+      "term": "上册",
+      "edition": "统编版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c1becbb7-300c-4ded-9310-f4444788b998&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_2860489fc83ddeb6cec5/standards",
+      "sourceFile": "world-sources.md",
+      "platformUpdated": "2026-08-18",
+      "count": 15
+    },
+    {
+      "id": "HI2",
+      "subject": "中国历史",
+      "term": "下册",
+      "edition": "统编版",
+      "publisher": "人民教育出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.kebiao.org/textbooks/ed_b66d9cd988b5b0bf54cf/standards",
+      "sourceFile": "world-sources.md",
+      "platformUpdated": "2026-03-04",
+      "count": 15
+    },
+    {
+      "id": "BI1",
+      "subject": "生物学",
+      "term": "上册",
+      "edition": "北师大版",
+      "publisher": "北京师范大学出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4ed36fa7-9b13-4d7c-bb68-fcb5cb02a98c&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.renjiaoshe.com/jiaocai/3473.html",
+      "sourceFile": "world-sources.md",
+      "platformUpdated": "2026-08-18",
+      "count": 13
+    },
+    {
+      "id": "BI2",
+      "subject": "生物学",
+      "term": "下册",
+      "edition": "北师大版",
+      "publisher": "北京师范大学出版社",
+      "official": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a6f48c49-5655-4938-b905-299c7f26ecc4&catalogType=tchMaterial&subCatalog=dzjc",
+      "directory": "https://www.51jiaoxi.com/sw/tb_b3002378/",
+      "sourceFile": "world-sources.md",
+      "platformUpdated": "2026-03-02",
+      "count": 13
+    }
+  ],
+  "points": [
+    {
+      "id": "CN1-01",
+      "section": "第一单元 新闻写作",
+      "name": "导语先交代要事",
+      "principle": "消息常把最有新闻价值的事实放在导语，背景和细节可后置；未知原因不当成事实。",
+      "prerequisite": "辨识时间与地点",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "潮讯电台只能先播一句。把封港范围、起始时间和受影响的航线剪进首句，引导船队改道。",
+      "feedback": "先讲风暴来历，断讯时船队还不知道哪座码头停航。",
+      "transfer": "换成临时开桥，带宽再减，首句仍能让该通行的船赶上窗口。",
+      "requires": [],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-02",
+      "section": "第一单元 新闻采访",
+      "name": "追问与交叉核实",
+      "principle": "采访要分清亲见和转述，用可核对的细节追问；多个转述若同源，仍非独立印证。",
+      "prerequisite": "区分事实和推测",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "带着潮表访问灯塔员和两名船工，沿消息来源找出警钟真正响过的时段。",
+      "feedback": "把三次转发当三次目击，回放时三条线汇到同一份错时录音。",
+      "transfer": "换到失物码头，不靠提示找到另一处独立时间戳，并保留尚无依据的空白。",
+      "requires": [
+        "CN1-01"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-03",
+      "section": "第二单元 学写传记",
+      "name": "生平节点与因果",
+      "principle": "传记以真实材料为基础，能按时间和转折组织代表性事件；先后发生不等于因果成立。",
+      "prerequisite": "阅读年表",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "用船匠的工单和手稿剪出小传，在改造前后的作品之间标明哪次失败促成了新船鳍。",
+      "feedback": "拿庆功照片解释早年的改造，试航记录与旁白时间对不上。",
+      "transfer": "为另一位船长重剪展片，能在缺少因果证据时只呈现时间顺序。",
+      "requires": [
+        "CN1-02"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-04",
+      "section": "第二单元 天上有颗“南仁东星”",
+      "name": "典型细节显人物",
+      "principle": "人物特写可用有代表性的言行表现品质，概括性评价要有材料支撑。",
+      "prerequisite": "识别动作与语言",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "从三段修船影像里剪出老匠人反复校准的手部动作，给新徒弟做开工短片。",
+      "feedback": "只留“最细心”的赞词，学徒看不到应复查的步骤。",
+      "transfer": "去掉旁白，为护林员另剪一段，让同伴看见其谨慎体现在哪个动作上。",
+      "requires": [],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-05",
+      "section": "第三单元 三峡",
+      "name": "时令与景物变化",
+      "principle": "写同一地点可按时令或水势分组，抓住各时段有区别的景物，不能将不同季节拼成同一瞬。",
+      "prerequisite": "辨认时间词",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "把古航记中不同季节的景象投回同一海峡，沿退水后才露出的石阶寻找旧泊位。",
+      "feedback": "把丰水和枯水描写叠在一起，石阶同时露出又沉没，航图出现重影。",
+      "transfer": "换成潮间林，根据新记录重建涨落两幅景，定位只在低潮出现的足迹。",
+      "requires": [],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-06",
+      "section": "第三单元 学习描写景物",
+      "name": "观察点和感官线索",
+      "principle": "选定观察位置，用可辨的方位、形态、声音等细节组织景物，远近变化须有依据。",
+      "prerequisite": "方位词与感官词",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "站在桅顶给浓雾中的伙伴传送地标描述，用近处铃声和远处缺口引导靠岸。",
+      "feedback": "混用岸上和船上的左右，伙伴在双礁间来回绕行。",
+      "transfer": "互换站位后重新描述同一入口，伙伴能从反方向抵达。",
+      "requires": [
+        "CN1-05"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-07",
+      "section": "第四单元 背影",
+      "name": "视角与情感转折",
+      "principle": "回忆性散文中，当时的感受和事后的理解可以不同；要从叙述时点和细节找依据。",
+      "prerequisite": "第一人称叙事",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "把旧航海日记与多年后的旁白分轨，让玩家先看见同伴离船，再发现他悄悄补过船帆。",
+      "feedback": "把后知的信息提前塞入旧日志，角色在发现补丁前已经道谢。",
+      "transfer": "切换成留守者的视角，保留其尚未知道的部分，让新线索触发情绪变化。",
+      "requires": [
+        "CN1-04"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-08",
+      "section": "第四单元 白杨礼赞",
+      "name": "由物及人的象征",
+      "principle": "象征需要具体物象的特征与所表达的品质形成联系，意义取决于上下文。",
+      "prerequisite": "从特征提取共性",
+      "difficulty": 3,
+      "mode": "建造",
+      "action": "设计港口纪念灯影，把红树根彼此支撑与船员合力托船两幕相接，让两组动作相互照应。",
+      "feedback": "若只放好看的花色，投影中的人和树没有共同动作，寓意缺少依据。",
+      "transfer": "改用旧帆表现修补后的坚韧，展示可支撑新解读的物象细节，允许不同剪法。",
+      "requires": [
+        "CN1-04"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-09",
+      "section": "第五单元 中国石拱桥",
+      "name": "说明中的限定语",
+      "principle": "说明文可用数字、举例和比较突出特征；时间、范围、程度等限定语决定判断适用的边界。",
+      "prerequisite": "识别数量与条件",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "给摆渡队制作桥洞通行图，把测量时的水位与净高绑定，让不同船只按潮位选洞。",
+      "feedback": "删去“低潮时”，涨潮后的高桅船会在模拟航线上卡住。",
+      "transfer": "给浮桥换装载标识，在水位或载重变化时仍能读出适用条件。",
+      "requires": [
+        "CN1-05"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-10",
+      "section": "第五单元 苏州园林",
+      "name": "总分结构与特征",
+      "principle": "先概括对象的总体特征，再按不同方面选择能共同支撑它的材料，避免简单罗列。",
+      "prerequisite": "提取共同特点",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "筹建避风船坞展馆，把分散的堤、门、泊位模型围绕“层层减浪”组织成参观动线。",
+      "feedback": "混入无关的船漆花色，游客追踪浪头时找不到下一处结构。",
+      "transfer": "换成集雨庭院，自定总体特征，删去无关展品后仍保留两种不同的支撑材料。",
+      "requires": [
+        "CN1-09"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-11",
+      "section": "第六单元 《孟子》三章",
+      "name": "对比如何支撑观点",
+      "principle": "比较相似情境中的不同做法及结果，可突出关键差异；无关差异会削弱论证。",
+      "prerequisite": "辨认主张和材料",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "在船会投影两次相近潮况的协作记录，展示共享航标如何改变回港结果，为共建方案争取船队。",
+      "feedback": "用晴天快艇对比暴雨拖船，对方从画面指出差异还可能源于天气或船型。",
+      "transfer": "面对新反例，主动缩小主张适用范围或补入更可比的航次。",
+      "requires": [
+        "CN1-10"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN1-12",
+      "section": "第六单元 愚公移山",
+      "name": "寓言中的立场和前提",
+      "principle": "寓言常借夸张与对话凸显观念冲突；人物推论可能取决于不同的时间尺度和隐含前提。",
+      "prerequisite": "辨别说话者",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "让两位造岛人分别按一季和三代的眼光操纵堆沙沙盘，追踪各自计划依赖的条件。",
+      "feedback": "把接力建设理解为一人一季完工，沙盘里临近换季只筑成一角。",
+      "transfer": "更换泥沙补给和后继人手，指出哪项前提改变了计划的说服力。",
+      "requires": [
+        "CN1-11"
+      ],
+      "book": "CN1"
+    },
+    {
+      "id": "CN2-01",
+      "section": "第一单元 社戏",
+      "name": "叙事线索与详略",
+      "principle": "围绕叙述重点安排详略，反复出现的人、物或事件能串联经历与情感。",
+      "prerequisite": "区分主次事件",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "循一盏鱼灯找齐海祭前后的记忆碎片，用有限镜头重建伙伴如何从陌生到互信。",
+      "feedback": "把篇幅全给灯会盛景，两人从争执直接跳到同船，缺了和好的关键行动。",
+      "transfer": "改为讲述“第一次独自掌舵”，沿同一晚的素材重排详略并保留转折。",
+      "requires": [
+        "CN1-07"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-02",
+      "section": "第一单元 安塞腰鼓",
+      "name": "语言节奏塑造场面",
+      "principle": "排比、反复和长短句的变化能形成节奏；朗读的停连和重音应服务于情景变化。",
+      "prerequisite": "短句与停顿",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "为龙舟动画录制文字节拍谱，把起步、齐桨、冲线的口令分组，拖动停顿让桨手同步。",
+      "feedback": "长句挤进冲刺段，口令还没落，前后桨已经错拍。",
+      "transfer": "换成安静进港的情境，重排停连使动作自然放缓，而非一味加速。",
+      "requires": [],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-03",
+      "section": "第二单元 大自然的语言",
+      "name": "逻辑顺序与解释",
+      "principle": "科普说明可从可观察现象引出问题，再按影响因素、原因或应用展开，让读者看见解释链。",
+      "prerequisite": "现象与原因",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "追踪同种花在山顶和海边的花期，为迁飞伙伴布一条从观测点通向温度记录的解说路线。",
+      "feedback": "直接用单次开花下结论，遇到背阴坡的记录时路线预测落空。",
+      "transfer": "换一座岛，补入不同条件下的记录，能重构从观察到解释的路线。",
+      "requires": [
+        "CN1-10"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-04",
+      "section": "第二单元 月亮是从哪里来的",
+      "name": "假说与证据",
+      "principle": "假说是待检验的解释；同一证据可能符合多种假说，能区分它们的证据更有价值。",
+      "prerequisite": "事实与推测",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "为发亮的潮痕建立两种成因模型，派侦察艇去两模型预测不同的位置采集影像。",
+      "feedback": "只采集两者都能解释的亮斑，两条预测轨迹仍重叠。",
+      "transfer": "在迷雾成因任务中主动寻找反例，证据不足时保留两个模型。",
+      "requires": [
+        "CN2-03"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-05",
+      "section": "第三单元 桃花源记",
+      "name": "文言行踪与省略",
+      "principle": "文言叙事中主语常省略，可沿上下文的动作、地点和人物转换补出行动者，避免张冠李戴。",
+      "prerequisite": "文言常见动词",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "让小艇和引路人分别沿古记中的动作标记前进，重现登陆、探路、折返的路径。",
+      "feedback": "把换人后的动作全归给船主，空艇在陆地留下不合理的航迹。",
+      "transfer": "遇到两位向导交替行动的新航记，按上下文恢复各自路线。",
+      "requires": [
+        "CN1-06"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-06",
+      "section": "第三单元 核舟记",
+      "name": "空间说明与局部关系",
+      "principle": "说明复杂物件时应明确基准方向、整体与局部的位置关系，转换观察面要有标志。",
+      "prerequisite": "部件与方位",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "隔屏描述微型船模，让伙伴从船首到船尾装回窗、舵和锚；可切换俯视和侧视。",
+      "feedback": "视角翻转却不重设基准，窗和舵柄落在相反一侧。",
+      "transfer": "换成剖开的灯塔模型，伙伴只凭说明也能把两层机关装回原位。",
+      "requires": [
+        "CN1-06"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-07",
+      "section": "第四单元 撰写演讲稿",
+      "name": "面向听众组织论据",
+      "principle": "演讲要围绕明确主张，考虑听众关切，选择相关事实并说明它们怎样支持行动。",
+      "prerequisite": "概括观点",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "船坞准备共用修理台，向渔队展示等候时长，向工匠展示返工记录，共同争取试运行。",
+      "feedback": "只讲修理台漂亮，工匠仍在追问谁负责返工，轮班表留空。",
+      "transfer": "换到关心噪声的住户场合，保留同一事实底稿，调整论据并提出可执行安排。",
+      "requires": [
+        "CN1-11"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-08",
+      "section": "第四单元 举办演讲比赛",
+      "name": "现场表达与回应",
+      "principle": "口语表达要让重点可听辨；可用停顿、重音、复述和回应帮助听众抓住主张。",
+      "prerequisite": "语速和重音",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "调节港口扩音器的句间停顿，把观众的疑虑复述进下一段，让不同船组确认分工。",
+      "feedback": "数字和地点连成一串，回声里两个小队同时认领一座码头。",
+      "transfer": "改在有延迟的海上连线，听众能分别复述自己的行动和时点。",
+      "requires": [
+        "CN2-02",
+        "CN2-07"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-09",
+      "section": "第五单元 学写游记",
+      "name": "游踪与观察点",
+      "principle": "游记以游踪串联见闻，区分移动中的景物变化和定点观察，适当交代视角转换。",
+      "prerequisite": "观察顺序",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "驾驶小艇沿海蚀洞制作路线手账，给每张局部速写标注停船位置和转向。",
+      "feedback": "把回望的石门画成前方景物，跟航者折返原地。",
+      "transfer": "逆向穿洞后重做手账，新同伴能据此找到此前被遮挡的岔路。",
+      "requires": [
+        "CN2-05"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-10",
+      "section": "第五单元 一滴水经过丽江",
+      "name": "视角限制与想象",
+      "principle": "拟人化叙述可借非人的观察视角串联景物；想象仍要顾及观察者能经历的路线和感受。",
+      "prerequisite": "第一人称与拟人",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "化作一粒漂流种子，把沿途可见的海岸变化剪成旅行片，未亲历的片段由信使转述。",
+      "feedback": "种子留在外海却直接目睹内陆集市，镜头轨迹断开。",
+      "transfer": "改从风筝的视角叙述同一段航路，新增高空可见的信息并舍弃水底细节。",
+      "requires": [
+        "CN2-09"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-11",
+      "section": "第六单元 《礼记》二则",
+      "name": "从概括到举例",
+      "principle": "论述中的具体做法往往用来展开抽象主张；举例时须说明例子与主张的对应关系。",
+      "prerequisite": "概括与例证",
+      "difficulty": 3,
+      "mode": "经营",
+      "action": "把新手船队的互助约定落到共享工具、师徒换岗等日程，旁观者能从实际安排看见约定。",
+      "feedback": "只有“互相帮助”的牌匾，新学徒在维修时依旧找不到搭档。",
+      "transfer": "以相同主张改造观测站日程，让不同工种都有具体的互助途径。",
+      "requires": [
+        "CN2-07"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "CN2-12",
+      "section": "第六单元 马说",
+      "name": "托物寓意与归因",
+      "principle": "托物寓意借事物处境寄托观点；要联系全文辨认表层评价与实际原因的反差。",
+      "prerequisite": "识别比喻与反差",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "让被称为“慢艇”的伙伴重演不同负载与维护条件下的航程，剪出一则反讽的港口短剧。",
+      "feedback": "只给慢艇贴上懒惰标签，观众看不到调度者始终多装了一倍货。",
+      "transfer": "换成沉默的报潮鸟，安排另一组对照情节，让观众从处境读出隐含批评。",
+      "requires": [
+        "CN1-08",
+        "CN2-04"
+      ],
+      "book": "CN2"
+    },
+    {
+      "id": "MA1-01",
+      "section": "第十三章 三角形",
+      "name": "三边围合",
+      "principle": "三根正长度直杆能围成三角形，当且仅当最短两根的长度之和大于最长一根。",
+      "prerequisite": "比较线段长度",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "废料堆里挑三根杆搭三角帆架，留出帆面。",
+      "feedback": "两短边之和恰等于长边，接头虽能碰到，帆架却摊成了一条线。",
+      "transfer": "换成两根定长杆，让玩家在伸缩杆刻度上划出所有能撑开帆面的区间。",
+      "requires": [],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-02",
+      "section": "第十三章 三角形",
+      "name": "三角形的稳定性",
+      "principle": "平面内三边长度固定的三角形形状、大小确定；铰接四边形加合适的对角撑可分成两个三角形。",
+      "prerequisite": "关节和刚性杆",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "只带一根斜撑，给晃动的四边形浮桥加固。",
+      "feedback": "沿已有边叠杆只加厚一侧，浪来时桥面仍剪切变形。",
+      "transfer": "换成两格相连的框架，用尽量少的杆消掉全部侧向晃动。",
+      "requires": [
+        "MA1-01"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-03",
+      "section": "第十三章 三角形",
+      "name": "内角与外角",
+      "principle": "平面三角形内角和为180°，一边延长形成的外角等于与它不相邻的两个内角之和。",
+      "prerequisite": "平角和邻补角",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "三座浮标围成三角航线，按两处已知内角转动第三处的航向箭头，使无人艇闭环。",
+      "feedback": "把第三个内角当作相对原航向的转角，艇首偏离起点。",
+      "transfer": "改变航线形状并反向巡航，在首圈内完成转向和回港。",
+      "requires": [
+        "MA1-01"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-04",
+      "section": "第十四章 全等三角形",
+      "name": "全等与对应关系",
+      "principle": "两个三角形全等时，对应边相等、对应角相等；旋转、平移或翻折不改变全等关系。",
+      "prerequisite": "顶点与对边",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "转动或翻转一片带三色接头的翼板，给同形破翼补上匹配的铆钉孔。",
+      "feedback": "只对齐一条边且颠倒了端点，第三孔悬在翼外。",
+      "transfer": "换去颜色提示，依据长短边和角的位置给另一艘艇配翼。",
+      "requires": [],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-05",
+      "section": "第十四章 全等三角形",
+      "name": "边角边判定",
+      "principle": "若两三角形有两边及它们的夹角分别相等，则两三角形全等；只给两边和非夹角一般不足。",
+      "prerequisite": "角与夹角",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "侦察伙伴只有三次测量的电量，遥测两条臂和夹角，让船厂复刻救援吊臂。",
+      "feedback": "测得两臂长 5、8 和短臂所对的 30° 角，回放中出现两种满足读数但吊点不同的臂架。",
+      "transfer": "在另一侧支架上重新选两个长度和一个角，确保只能拼出一种形状。",
+      "requires": [
+        "MA1-04"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-06",
+      "section": "第十四章 全等三角形",
+      "name": "角平分线与等距",
+      "principle": "角平分线上的点到角两边的垂直距离相等；角内部到两边距离相等的点在角平分线上。",
+      "prerequisite": "点到直线的距离",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "在楔形航道架一排浮灯，使两侧护壁与灯列保持对称余量。",
+      "feedback": "从灯斜量到两个码头端点，看似等长，垂直间隙却一大一小。",
+      "transfer": "换成夹角更窄的岩洞，在两壁夹角变化后重定中间航线。",
+      "requires": [
+        "MA1-04"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-07",
+      "section": "第十五章 轴对称",
+      "name": "轴对称与对应点",
+      "principle": "两个不同的对称点的连线被对称轴垂直平分；轴上的点保持原位。",
+      "prerequisite": "垂线与中点",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "沿倾斜龙骨给机械鳐补齐另一侧的推进鳍，试滑观察两鳍是否同步。",
+      "feedback": "水平挪过去而未沿垂线量等距，折合预览中鳍尖错位。",
+      "transfer": "把龙骨转向，撤掉折合预览，重建含轴上固定点的三孔支架。",
+      "requires": [
+        "MA1-04"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-08",
+      "section": "第十五章 轴对称",
+      "name": "镜像求最短折线",
+      "principle": "两点在直线同侧，先将终点关于直线对称；起点到像点的线段与直线的交点使经该线一次的总路程最短，须检查交点可达。",
+      "prerequisite": "两点间线段最短",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "小艇要碰一次直岸补给再赶去救援，拖动靠岸点，用有限燃料跑完全程。",
+      "feedback": "把靠岸点放在起点正下方，第一段虽短，绕回目标却烧光燃料。",
+      "transfer": "岸线倾斜且补给只在有限岸段开放；镜像交点越界时改用最靠近交点的可用端点。",
+      "requires": [
+        "MA1-07"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-09",
+      "section": "第十五章 轴对称",
+      "name": "等腰三角形的对称轴",
+      "principle": "等腰三角形两底角相等，顶角平分线、底边上的高和中线重合。",
+      "prerequisite": "中线与高",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "用两根等长拉索撑起灯塔拱顶，在底边布置正对顶点的升降轨道。",
+      "feedback": "把轨道偏向一侧却保持竖直，升降舱升到顶处卡边。",
+      "transfer": "旋转底座，在斜底边上重新定位垂直且平分底边的轨道。",
+      "requires": [
+        "MA1-07"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-10",
+      "section": "第十六章 整式的乘法",
+      "name": "同底数幂与幂的乘方",
+      "principle": "对正整数 m、n，同底数幂相乘为 aᵐ·aⁿ＝aᵐ⁺ⁿ；幂的乘方为 (aᵐ)ⁿ＝aᵐⁿ。",
+      "prerequisite": "乘方的含义",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "用二倍传动组拼升降机，决定把两组串接，还是把整套重复安装。",
+      "feedback": "把串接的级数相乘，空载试车时吊笼越过停靠线。",
+      "transfer": "换成三倍模块，在限制轴数下让两条不同传动链输出同速。",
+      "requires": [],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-11",
+      "section": "第十六章 整式的乘法",
+      "name": "多项式相乘",
+      "principle": "相乘时每一项都要分配到另一因式的每一项，例：(x+a)(x+b)＝x²+(a+b)x+ab。",
+      "prerequisite": "分配律与合并同类项",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "鱼市两侧同时扩建，按拼块面积订购防滑板，既不留空也不积压。",
+      "feedback": "只备两条长边的板材，角落留下 a×b 的缺口。",
+      "transfer": "更换原场地的长宽，拆出所有新增区域后精确下料。",
+      "requires": [],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-12",
+      "section": "第十六章 整式的乘法",
+      "name": "完全平方公式",
+      "principle": "(a+b)²＝a²+2ab+b²，(a−b)²＝a²−2ab+b²；交叉项来自两次分配。",
+      "prerequisite": "正方形面积",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "把正方形太阳帆每边延长同一段，用旧方帆、窄条和角片无缝铺满。",
+      "feedback": "只带两块正方形，海风从两条长方形缺口漏掉。",
+      "transfer": "下一张帆要缩边，裁掉两个边条时保留重叠角只扣一次。",
+      "requires": [
+        "MA1-11"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-13",
+      "section": "第十六章 整式的乘法",
+      "name": "平方差公式",
+      "principle": "(a+b)(a−b)＝a²−b²；边长 a 的正方形改成长宽分别为 a+b、a−b 的矩形时，面积减小 b²（0＜b＜a）。",
+      "prerequisite": "分配律与正方形面积",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "把边长为 a 的方形甲板裁成一长一短的新甲板，两边分别增减 b，余料做修理片。",
+      "feedback": "误以为周长相同面积也相同，拼完后多一块边长 b 的正方片。",
+      "transfer": "按指定正方余料大小改造另一张方板，保持周长不变。",
+      "requires": [
+        "MA1-11"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-14",
+      "section": "第十七章 因式分解",
+      "name": "提取公因式",
+      "principle": "把各项共有的因式提到括号外，保持恒等关系，如 3x²+6x＝3x(x+2)。",
+      "prerequisite": "整式的乘法",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "船厂把整批不同长度的龙骨和边条拆成相同料包，一次装满所有工位。",
+      "feedback": "只给第一类材料除去公因式，复制料包后第二类材料超支。",
+      "transfer": "换一批含不同幂次的材料，用最大公共单项式拆包，再合包还原原清单。",
+      "requires": [
+        "MA1-11"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-15",
+      "section": "第十七章 因式分解",
+      "name": "公式法分解因式",
+      "principle": "可将平方差 a²−b² 分解为 (a+b)(a−b)；平方和一般不适用此公式。",
+      "prerequisite": "平方差与矩形面积",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "从大正方形网布切去角上的小正方形，把剩料重新拼成一整张长方形网。",
+      "feedback": "把两边都取成边长之差，拼出的网太小，地上还剩两条布。",
+      "transfer": "换成另一种缺角尺寸，直接调整网架两边让网布无重叠、无剩余。",
+      "requires": [
+        "MA1-13"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-16",
+      "section": "第十八章 分式",
+      "name": "分式的有意义条件",
+      "principle": "分式 A/B 要求 B≠0；在原定义范围内，分子与分母同除一个非零公因式，值不变。",
+      "prerequisite": "因式分解",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "设置水车每圈输水量的仪表，把分子分母共用的传动倍数约去，并保留停转保护。",
+      "feedback": "约分后把零转数也当正常工况，静止水车的仪表仍给出输水读数。",
+      "transfer": "换成两机转速差作分母，试出同速时仪表该显示无有效读数。",
+      "requires": [
+        "MA1-14"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-17",
+      "section": "第十八章 分式",
+      "name": "分式乘除",
+      "principle": "分式相乘可将分子相乘、分母相乘；除以非零分式可乘其倒数，原分母都须非零。",
+      "prerequisite": "约分与倒数",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "串联两个带比例刻度的缩放镜头，反装一组使远处信标恢复原大小。",
+      "feedback": "把反向倍率继续正乘，信标大到溢出取景框。",
+      "transfer": "更换前镜倍率，用不同的两片后镜恢复一比一标尺。",
+      "requires": [
+        "MA1-16"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-18",
+      "section": "第十八章 分式",
+      "name": "分式加减",
+      "principle": "异分母分式先通分再加减分子；若两泵独立且流量恒定，各用 a、b 小时排空同一池，合排速率为 1/a+1/b 池每小时。",
+      "prerequisite": "通分与单位工作量",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "涨潮前安排两台泵的并行时段，留出保养时间并排净船坞。",
+      "feedback": "把两台泵的单独用时相加，明明并行却给出更慢的进度。",
+      "transfer": "换成一进一出两股恒流，在水位越界前调好净流量。",
+      "requires": [
+        "MA1-16"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-19",
+      "section": "第十八章 分式",
+      "name": "负整数指数",
+      "principle": "当 a≠0、n 为正整数时，a⁻ⁿ＝1/aⁿ，且 a⁰＝1。",
+      "prerequisite": "幂和倒数",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "调节以十倍为一级的地图缩放器，从海湾大图切到微小零件图并原路复位。",
+      "feedback": "把负指数当负倍率，缩小镜组被错误翻转，视野未按比例缩小。",
+      "transfer": "换用二倍刻度，在有限的放缩步数里拼出原比例。",
+      "requires": [
+        "MA1-10"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA1-20",
+      "section": "第十八章 分式",
+      "name": "分式方程与验根",
+      "principle": "去分母前保留分母非零限制；解出的值还要代回原式并检查实际情境的范围。",
+      "prerequisite": "一元一次方程",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "设小艇静水速度为 v、水流速度为 u，用逆流用时 s/(v−u) 与会合时刻反推发动机挡位。",
+      "feedback": "只看变形后的读数，忽略 v 必须大于 u，艇停在原地或倒退。",
+      "transfer": "更换水流和会合距离，排除使分母为零或时间不合条件的候选挡位，按时抵达。",
+      "requires": [
+        "MA1-16"
+      ],
+      "book": "MA1"
+    },
+    {
+      "id": "MA2-01",
+      "section": "第十九章 二次根式",
+      "name": "算术平方根",
+      "principle": "实数范围内 √a 要求 a≥0，结果非负；√(x²) 是 x 的绝对值。",
+      "prerequisite": "平方与绝对值",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "按正方形舱盖的面积裁边，让刻度尺读出边长而非面积。",
+      "feedback": "把面积数值当边长，裁片远大于舱口。",
+      "transfer": "把舱盖移到坐标轴负侧，仍按两端点间的正距离正确裁边。",
+      "requires": [],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-02",
+      "section": "第十九章 二次根式",
+      "name": "根式乘除与化简",
+      "principle": "a、b 非负时 √a·√b＝√(ab)；若 b＞0 则 √a/√b＝√(a/b)。",
+      "prerequisite": "算术平方根",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "用若干边长 √2 的方片拼一张边长 √18 的正方网，按边长比布置每排片数。",
+      "feedback": "把面积比当边长比，第一排就用光了全部方片。",
+      "transfer": "换成不同面积比的方片，减少废料并铺到四角。",
+      "requires": [
+        "MA2-01"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-03",
+      "section": "第十九章 二次根式",
+      "name": "同类二次根式相加",
+      "principle": "先化简，再合并被开方数相同的根式，例：√8+√2＝3√2。",
+      "prerequisite": "合并同类项",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "首尾拼接两根斜撑的备用绳，把总长度转成短绳单元。",
+      "feedback": "直接把被开方数相加，绳端离固定环仍差一截。",
+      "transfer": "在新的绳梯里同时使用加、减段，准确补齐断绳。",
+      "requires": [
+        "MA2-02"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-04",
+      "section": "第二十章 勾股定理",
+      "name": "勾股定理",
+      "principle": "直角三角形两直角边 a、b 与斜边 c 满足 a²+b²＝c²。",
+      "prerequisite": "平方根与直角",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "艇上只有一卷牵引线，按海图上东西、南北两个垂直距离放出跨湾直线。",
+      "feedback": "把两段路程直接相加，牵引线拖进礁区。",
+      "transfer": "调换起点和终点，用斜距及一条直角边定位另一条边的终点。",
+      "requires": [
+        "MA2-01"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-05",
+      "section": "第二十章 勾股定理",
+      "name": "勾股定理的逆定理",
+      "principle": "若三角形三边满足 a²+b²＝c²，则 c 所对的角为直角。",
+      "prerequisite": "三角形与勾股定理",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "用带等距绳结的闭环围成三角形，在沙地定出垂直船坞的边线。",
+      "feedback": "只把绳结分成三份，量出的角不直，船轨逐渐偏向一侧。",
+      "transfer": "改用非三四五整数倍的边组，如 5、12、13，仍能准确定位直角。",
+      "requires": [
+        "MA2-04",
+        "MA1-01"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-06",
+      "section": "第二十一章 四边形",
+      "name": "多边形内角和",
+      "principle": "凸 n 边形从一个顶点可分成 n−2 个三角形，内角和为 (n−2)×180°。",
+      "prerequisite": "三角形内角和",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "把凸多边形船坞分成三角作业区，用总角度余量调最后的转角接头。",
+      "feedback": "把顶点数当三角形数，接头转过头，围栏重叠。",
+      "transfer": "增加一个折角后不靠试装直接重调末端接头。",
+      "requires": [
+        "MA1-03"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-07",
+      "section": "第二十一章 四边形",
+      "name": "平行四边形的判定",
+      "principle": "在普通四边形中，两条对角线互相平分与该四边形是平行四边形等价。",
+      "prerequisite": "线段中点",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "两根交叉连杆共用一枚铆钉，调整铆点使四端围出的两组对边始终平行。",
+      "feedback": "只让一根杆被平分，伸缩时对边逐渐张开。",
+      "transfer": "两杆改成不同长度后，用各自中点重新装配推拉架。",
+      "requires": [],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-08",
+      "section": "第二十一章 四边形",
+      "name": "三角形的中位线",
+      "principle": "连接三角形两边中点的线段平行于第三边，且长为其一半。",
+      "prerequisite": "中点和平行",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "海湾两端看得见却过不去，在岸上找两条探测线的中点，用短基线估算湾口宽度。",
+      "feedback": "直接照抄中点间距，布下的浮网只够拦一半湾口。",
+      "transfer": "换成倾斜峡口，利用中位线同时还原宽度和方向。",
+      "requires": [
+        "MA2-07"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-09",
+      "section": "第二十一章 四边形",
+      "name": "矩形、菱形与正方形",
+      "principle": "在平行四边形中，对角线相等可判为矩形，互相垂直可判为菱形，两者兼具可判为正方形。",
+      "prerequisite": "平行四边形判定",
+      "difficulty": 3,
+      "mode": "建造",
+      "action": "调整交叉轨道的长度与夹角，让四端分别接入长舱口和正方形舱口。",
+      "feedback": "仅把对角线调成垂直，四边虽相等，方形货柜仍卡在斜角。",
+      "transfer": "改变一根轨道长度后，再把架子从菱形恢复成正方形。",
+      "requires": [
+        "MA2-07"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-10",
+      "section": "第二十二章 函数",
+      "name": "输入与唯一输出",
+      "principle": "在给定范围内，若每个输入恰有一个确定输出，输出就是输入的函数；不同输入可有相同输出。",
+      "prerequisite": "有序数对",
+      "difficulty": 1,
+      "mode": "推演",
+      "action": "把潮位记录接入自动升降台，按时刻索引高度，让平台跟随潮面。",
+      "feedback": "反过来只凭高度定时，同一潮位在涨落两段触发了两次出发。",
+      "transfer": "给航标灯编排按时刻变化的亮度，允许不同时间同亮度而消除同刻冲突。",
+      "requires": [],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-11",
+      "section": "第二十二章 函数",
+      "name": "图象与取值范围",
+      "principle": "图象上的点对应允许的一组输入与输出；自变量只取整数时，图象由离散点表示。",
+      "prerequisite": "平面直角坐标",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "用整箱数量和载重记录作图，设定小艇可接运的最大箱数。",
+      "feedback": "沿直线取到半箱，装货机找不到对应规格。",
+      "transfer": "改装连续可分装的淡水，重新开放中间值并保留舱容上限。",
+      "requires": [
+        "MA2-10"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-12",
+      "section": "第二十二章 函数",
+      "name": "表格和图象互译",
+      "principle": "表格行有对应关系，图象横纵坐标由轴的含义与刻度确定；观测点之间的趋势需要额外假设。",
+      "prerequisite": "坐标轴与刻度",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "把分时水位记录描到海图，选择有实测通航余量的时刻驶过浅滩。",
+      "feedback": "忽略时间间隔不同，把连续两次等幅上涨误画成等速，航线预报失准。",
+      "transfer": "时间轴改为另一比例后，仍从记录中锁定实测可行的窗口。",
+      "requires": [
+        "MA2-10"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-13",
+      "section": "第二十三章 一次函数",
+      "name": "正比例与初始量",
+      "principle": "一次函数 y＝kx+b 中 k≠0；b＝0 时才为正比例函数，图象经过原点。",
+      "prerequisite": "函数的概念",
+      "difficulty": 1,
+      "mode": "经营",
+      "action": "给补水船设置水量表，分别校准空舱和已有储水的起始刻度。",
+      "feedback": "强行让两条线都过原点，有水的船在出发时就少报一截。",
+      "transfer": "换成固定起步耗能的推进器，在开机瞬间读数仍正确。",
+      "requires": [
+        "MA2-10"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-14",
+      "section": "第二十三章 一次函数",
+      "name": "斜率和变化方向",
+      "principle": "一次函数的变化率 k＝Δy/Δx，Δx≠0；k 的符号决定随 x 增大而上升还是下降。",
+      "prerequisite": "差与比值",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "根据两个时刻的测值调泵速，让水位在检修时刻落到指定线。",
+      "feedback": "只看水位差不看时间差，换一组观测间隔后抽水过快。",
+      "transfer": "反向蓄水并换时间单位，重设速率使水位准时到线。",
+      "requires": [
+        "MA2-12",
+        "MA2-13"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-15",
+      "section": "第二十三章 一次函数",
+      "name": "交点与方案切换",
+      "principle": "两个一次函数图象交点表示同一输入下输出相等；交点两侧可据函数值大小选择方案。",
+      "prerequisite": "一次函数与方程组",
+      "difficulty": 3,
+      "mode": "战斗",
+      "action": "面对偷电机械蟹，比较两种护盾的开机耗电与每秒耗电，按每波时长挑选更节能的一种。",
+      "feedback": "每波只用开机便宜的护盾，持续消耗偏高，在长波攻击中途断电。",
+      "transfer": "给护盾换电芯后重设切换时长，并处理两种耗电线交点落在战斗时长之外的情形。",
+      "requires": [
+        "MA2-14"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-16",
+      "section": "第二十四章 数据的分析",
+      "name": "加权平均数",
+      "principle": "合并多组平均数时按各组个数加权，合并均值为各组总量之和除以总个数。",
+      "prerequisite": "算术平均数",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "合并两支船队不同数量的单船耗能记录，按每艘平均耗能订购补给。",
+      "feedback": "直接平均两队均值，小队的极端耗能扭曲了总预算。",
+      "transfer": "拆分或合并船队但保留原始记录，结算所得的总体均值不变。",
+      "requires": [],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-17",
+      "section": "第二十四章 数据的分析",
+      "name": "中位数与众数",
+      "principle": "排序后取居中值，偶数个时取中间两数的平均，得到中位数；出现次数最多的值为众数，可不止一个。",
+      "prerequisite": "数据排序",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "按常见船型备件的实际出现频次备货，另用居中等待时间安排轮班。",
+      "feedback": "把居中尺码当最常用尺码，热门配件断货。",
+      "transfer": "订单里加入极端等待值和两个并列热门规格，仍能分别调节轮班和库存。",
+      "requires": [],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-18",
+      "section": "第二十四章 数据的分析",
+      "name": "方差与稳定性",
+      "principle": "方差是各数据与平均数之差的平方的平均数；同单位、均值相同的两组中，方差小的一组更集中。",
+      "prerequisite": "平均数与平方",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "两台发动机平均转速相同，用记录的波动幅度挑出更适合运送精密镜片的一台。",
+      "feedback": "只盯平均转速，剧烈忽快忽慢的机组让镜片不断偏位。",
+      "transfer": "换成均值相同、极差相同的两组读数，依据各点偏离程度选机。",
+      "requires": [
+        "MA2-16"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-19",
+      "section": "第二十四章 数据的分析",
+      "name": "四分位数",
+      "principle": "排序后的下、上四分位数 Q₁、Q₃ 标示约四分之一和四分之三处；Q₃−Q₁ 描述中间约一半数据的跨度。",
+      "prerequisite": "中位数",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "对八次航程用时排序，按上下半组各自的中位数划出常见到港区间。",
+      "feedback": "把最早和最晚当四分位数，两个异常航次撑满了时刻表。",
+      "transfer": "改用十二条记录，比较两港中间一半到港时间的集中程度。",
+      "requires": [
+        "MA2-17"
+      ],
+      "book": "MA2"
+    },
+    {
+      "id": "MA2-20",
+      "section": "第二十四章 数据的分析",
+      "name": "分组与频数",
+      "principle": "分组需覆盖所有观测值且互不重叠，频数之和等于观测总数，频率等于该组频数除以总数。",
+      "prerequisite": "区间与百分比",
+      "difficulty": 1,
+      "mode": "经营",
+      "action": "为按重量计费的传送带划分互斥重量段，使每件行李恰好进入一个货舱。",
+      "feedback": "相邻重量段都含边界值，同一件边界货物被记了两次。",
+      "transfer": "改变分界和总件数后，核对各组频数总和与实际件数仍一致。",
+      "requires": [],
+      "book": "MA2"
+    },
+    {
+      "id": "EN1-01",
+      "section": "Unit 1 Happy Holiday",
+      "name": "过去的行程",
+      "principle": "已结束的经历常用一般过去时，如 We saw a seal yesterday. 询问过去的普通动作用 did 加动词原形。",
+      "prerequisite": "时间词与常用动词",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "给外来船员发英语短讯，追问他们昨天去了哪里、见过什么，合并行程寻找走失的机械海豹。",
+      "feedback": "把经常停泊的地方当成昨天去过的地方，搜索艇只找到空泊位。",
+      "transfer": "换到节日失物任务，追问指定日期的去向，利用回答缩小搜索范围。",
+      "requires": [],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-02",
+      "section": "Unit 2 Home Sweet Home",
+      "name": "请求帮助与征求许可",
+      "principle": "Could you…? 常请对方做事，Could I…? 常征求自己做事的许可；情态动词后接动词原形。",
+      "prerequisite": "人称与动作词",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "共同整理船屋，向管家提出搬箱请求或借用小车，观察是谁动手、谁交出工具。",
+      "feedback": "想自己掌舵却说 Could you steer?，管家接过了舵。",
+      "transfer": "在轮流做饭时互换职责，能分别表达自己想做和请对方做的事。",
+      "requires": [],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-03",
+      "section": "Unit 3 Same or Different?",
+      "name": "比较方向",
+      "principle": "A is faster than B 表示 A 更快；A is as fast as B 表示二者速度相同。比较时须明确对象和维度。",
+      "prerequisite": "形容词与对象",
+      "difficulty": 1,
+      "mode": "经营",
+      "action": "用英文向搭档介绍两条运货鱼，按速度和耐力分配接力棒，观察它们能否顺利交接。",
+      "feedback": "把比较对象说反，慢鱼被安排上赶潮的一段。",
+      "transfer": "鱼群属性重排后，在速度相同、耐力不同的情况下也能准确安排分工。",
+      "requires": [],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-04",
+      "section": "Unit 3 Same or Different?",
+      "name": "动作方式的比较",
+      "principle": "比较动作可用副词比较级，如 A turns more slowly than B；能把动作快慢与物体大小分开描述。",
+      "prerequisite": "识别动作与修饰词",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "驾驶夜巡艇，用英文让后方无人艇转弯更慢、直行更快，护送发光鱼群穿过弯道。",
+      "feedback": "只说小艇更小，伙伴更换了艇型，却仍在转弯时冲过目标。",
+      "transfer": "换成升降吊篮，在不换设备的情况下分别调整两段动作速度。",
+      "requires": [
+        "EN1-03"
+      ],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-05",
+      "section": "Unit 4 Amazing Plants and Animals",
+      "name": "最高级的范围",
+      "principle": "最高级要有比较范围，如 the tallest tree on this island；缩小或扩大范围，结论可能改变。",
+      "prerequisite": "比较级",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "用英文给航拍鸟下达巡查目标，在指定小岛寻找最高的树冠，给迷路队伍作标记。",
+      "feedback": "漏掉小岛范围，航拍鸟飞到群岛另一端更高的树上。",
+      "transfer": "切换到湿地范围，改按最宽树冠定位，指令仍能引向目标。",
+      "requires": [
+        "EN1-03"
+      ],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-06",
+      "section": "Unit 5 What a Delicious Meal!",
+      "name": "数量和计量单位",
+      "principle": "可数名词按个计量；不可数物质可借容器或单位表达数量，如 two cups of rice，复数落在计量词上。",
+      "prerequisite": "食物与数字",
+      "difficulty": 1,
+      "mode": "经营",
+      "action": "在漂浮厨房用英文向仓库调拨水果和米，按乘客数配出刚好够用的一锅饭。",
+      "feedback": "只报 two 而没报米的计量单位，仓库暂停装货并亮出不同大小的量具。",
+      "transfer": "换成不同容量的壶和果汁，能重新给出明确用量并减少剩余。",
+      "requires": [],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-07",
+      "section": "Unit 5 What a Delicious Meal!",
+      "name": "过程指令的顺序",
+      "principle": "操作说明可用动词原形开头的祈使句，配合 first、then、finally 明确动作和先后。",
+      "prerequisite": "烹饪动作与顺序词",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "录制英文步骤驱动机械厨师，把果肉去皮、切块、混合再分杯，回放观察成品。",
+      "feedback": "先混合再去皮，杯里留下果皮，机械夹爪已找不到完整水果。",
+      "transfer": "新原料可直接食用时，删去多余步骤，仍能让厨师独立完成新配方。",
+      "requires": [
+        "EN1-06"
+      ],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-08",
+      "section": "Unit 6 Plan for Yourself",
+      "name": "表达已有打算",
+      "principle": "主语加相应的 be going to 和动词原形可表达已有打算；时间和负责人让计划可执行。",
+      "prerequisite": "be 动词与日程",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "用英语共享周末修船计划，标出谁准备取料、谁准备装帆，与同伴协商可用时段。",
+      "feedback": "只表达想法而不说何时由谁做，两个工位争用一把扳手。",
+      "transfer": "材料晚到一天，主动改发计划，让不同人的工序重新衔接。",
+      "requires": [
+        "EN1-02"
+      ],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-09",
+      "section": "Unit 7 When Tomorrow Comes",
+      "name": "预测变化",
+      "principle": "will 加动词原形常表达对未来的预测，won’t 表否定；预测并不等于已发生的事实。",
+      "prerequisite": "时间与否定词",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "读取潮位趋势，用英文电台向商船预告哪条通道会露出、哪条不会，伙伴据此预留泊位。",
+      "feedback": "把 won’t 听成 will，候船图标挤在不会开放的航道。",
+      "transfer": "当两条航道的趋势互换，能同时更正肯定与否定预测。",
+      "requires": [
+        "EN1-08"
+      ],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-10",
+      "section": "Unit 7 When Tomorrow Comes",
+      "name": "未来会有什么",
+      "principle": "There will be 表示将来存在某事物，后接名词；There won’t be any… 表示将来没有。",
+      "prerequisite": "there be 结构",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "替未来港绘制英语语音蓝图，描述将新增的泊位和将消失的旧浮桥，让伙伴在未来层布置航线。",
+      "feedback": "把未来设施说成现有设施，施工船立刻去找还不存在的泊位。",
+      "transfer": "在重建前后两张港图间切换，明确区分当前仍有和将来不再有的设施。",
+      "requires": [
+        "EN1-09"
+      ],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-11",
+      "section": "Unit 8 Let's Communicate!",
+      "name": "约定条件与行动",
+      "principle": "谈论将来的可能情形时，if 从句常用一般现在时，主句可用 will 表示届时的行动。",
+      "prerequisite": "将来表达与条件",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "约定 If the light turns blue, we'll leave. 让两艘小艇在变色信号出现后才同步离港。",
+      "feedback": "把条件漏成无条件启航，第一艘艇在红灯阶段就出发。",
+      "transfer": "换成信使迟到的情境，能约定备用会合方案，条件不成立时保持原路线。",
+      "requires": [
+        "EN1-09"
+      ],
+      "book": "EN1"
+    },
+    {
+      "id": "EN1-12",
+      "section": "Unit 8 Let's Communicate!",
+      "name": "确认与修复误解",
+      "principle": "听到歧义时可用 Do you mean…? 复述关键内容求证，再确认双方同意的安排。",
+      "prerequisite": "请求与时间地点",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "两座码头都叫 Blue Pier，在电台追问具体方位和会合时间，标记共同泊位。",
+      "feedback": "原样重复重名地点，两个同伴仍奔向不同的桥。",
+      "transfer": "遇到口音干扰的新船号，能复述不确定的部分并按确认结果更正调度。",
+      "requires": [
+        "EN1-02"
+      ],
+      "book": "EN1"
+    },
+    {
+      "id": "EN2-01",
+      "section": "Unit 1 Time to Relax",
+      "name": "表达兴趣与目的",
+      "principle": "enjoy 后可接动名词，说明喜欢做的事；to 加动词原形可表达目的，如 I draw to relax.",
+      "prerequisite": "常见爱好和动词",
+      "difficulty": 1,
+      "mode": "经营",
+      "action": "为船员搭建岸上休息角，阅读他们用英语写的爱好和目的，把安静画台与热闹排练区分开。",
+      "feedback": "把练鼓放在想安静画画的伙伴身旁，对方收起了画架。",
+      "transfer": "换一批兴趣相同但目的不同的伙伴，仍能按需要重新安排场地。",
+      "requires": [],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-02",
+      "section": "Unit 2 Stay Healthy",
+      "name": "区分建议和选项",
+      "principle": "should 常表示建议，could 可提出可选做法；两者后接动词原形。建议须听取对方反馈。",
+      "prerequisite": "情态动词",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "向久坐操纵台的搭档提出休息建议，再给出散步或换班的选项，让对方安排暂停时机。",
+      "feedback": "把一个可选方案当作已经同意的排班，两个岗位的交接时间错开。",
+      "transfer": "遇到想安静休息的新伙伴，能提出另一种可行选择并确认其意愿。",
+      "requires": [
+        "EN1-02"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-03",
+      "section": "Unit 3 Growing Up",
+      "name": "情绪和诱因",
+      "principle": "make 加宾语加形容词可表达某事使某人有何感受，如 Loud bells make me nervous. 感受与事件须分清。",
+      "prerequisite": "人称和感受词",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "听同伴谈第一次夜航，找到让他紧张的环境因素，和他一起调整船舱布置。",
+      "feedback": "把“铃声让我紧张”听成“不喜欢夜航”，取消行程后原来的干扰仍在。",
+      "transfer": "换成另一位害怕被催促的同伴，先确认诱因再换沟通方式。",
+      "requires": [
+        "EN1-12"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-04",
+      "section": "Unit 4 The Wonders of Nature",
+      "name": "尺寸与单位",
+      "principle": "表达尺寸可用数值加单位加形容词，如 five metres deep；deep、wide、high 指不同方向。",
+      "prerequisite": "数字和测量词",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "接收英语探测报告，把深度、宽度、净高画进海洞剖面，判断小艇能否穿行。",
+      "feedback": "把宽度画成净高，桅杆在试航投影中碰顶。",
+      "transfer": "换到新船和新洞，按另一组口述尺寸绘出可行航道。",
+      "requires": [],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-05",
+      "section": "Unit 4 The Wonders of Nature",
+      "name": "比较差值",
+      "principle": "用数量短语修饰比较级可说出相差多少，如 two metres deeper than…；差值不等于总深度。",
+      "prerequisite": "比较级和测量单位",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "根据英语勘测日志中一个已知水深和两组相对差，给串联水潭部署不同长度的探绳。",
+      "feedback": "把深两米理解成总深两米，探绳悬在潭底上方。",
+      "transfer": "改以最深水潭为参照，能反推其余水潭深度，探头刚好触底。",
+      "requires": [
+        "EN1-03",
+        "EN2-04"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-06",
+      "section": "Unit 5 Nature's Temper",
+      "name": "重建过去进行的动作",
+      "principle": "was 或 were 加动词的 -ing 形式可表示过去某时正在发生的动作；一般过去时可标出其间发生的事件。",
+      "prerequisite": "过去时与时间轴",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "回放风雨夜的英语值班记录，把持续巡航放在时间带上，用一声断电提示标出事件点，定位当时的船。",
+      "feedback": "把正在巡航理解为已经返航，回放中的巡艇在断电前就离开了海湾。",
+      "transfer": "换一段码头录像，能把正在装货的区间和灯光熄灭的瞬间准确叠合。",
+      "requires": [
+        "EN1-01"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-07",
+      "section": "Unit 5 Nature's Temper",
+      "name": "同步与先后",
+      "principle": "while 常引出持续中的动作，强调两件事发生时段重叠；after 明确先后。",
+      "prerequisite": "动作持续与时间点",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "为风暴动画配英语旁白，控制两架观测机一边巡航一边拍摄，返航后才拼接图像。",
+      "feedback": "将同步航拍说成巡航之后拍，照片里只剩停机坪。",
+      "transfer": "调换两段录像的作业方式，用时间连接词复现先后和重叠两种轨迹。",
+      "requires": [
+        "EN2-06"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-08",
+      "section": "Unit 6 Crossing Cultures",
+      "name": "感受者与引发感受的事",
+      "principle": "surprised 描述感到惊讶的状态，surprising 描述令人惊讶的特征；留意是谁在感受。",
+      "prerequisite": "情绪形容词",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "为双语海祭影片配字幕，把访客的反应与使他惊讶的灯影分别对准镜头。",
+      "feedback": "把访客标成 surprising，解说变成在评价访客本人，字幕箭头指错对象。",
+      "transfer": "使用另一对形容词 interested 与 interesting，分别介绍观众和展品。",
+      "requires": [
+        "EN2-03"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-09",
+      "section": "Unit 6 Crossing Cultures",
+      "name": "跨文化征询习惯",
+      "principle": "用 Is it OK to…? 征询某一场合的习惯；对方的回答适用于具体情境，不能推及所有人。",
+      "prerequisite": "礼貌请求与许可",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "带着速写本走访港口仪式，征询是否可画人物、何时能展示，再和主持人商量展位。",
+      "feedback": "把允许速写当作同意公开，主人要求暂时撤下未确认的画像。",
+      "transfer": "换到习惯不同的船队，分别征询记录和分享的范围，用对方接受的方式展示。",
+      "requires": [
+        "EN1-02",
+        "EN1-12"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-10",
+      "section": "Unit 7 A Good Read",
+      "name": "阅读经历与具体时间",
+      "principle": "have 或 has 加过去分词可谈到现在为止的经历；讲明过去某次的具体时间通常用一般过去时。",
+      "prerequisite": "不规则动词与过去时",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "与海上书友交换读过的书目，再追问上次在哪个港口读过，追踪一本漂流航记。",
+      "feedback": "把“曾经读过”当成“昨天在本港读过”，追踪线落在错误的日期。",
+      "transfer": "用另一组访谈分清阅读经历与具体借阅时间，锁定书的下一站。",
+      "requires": [
+        "EN1-01"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-11",
+      "section": "Unit 7 A Good Read",
+      "name": "尚未完成与已经完成",
+      "principle": "already 常表示已完成，not…yet 常表示截至目前还没有完成；要明确动作和对象。",
+      "prerequisite": "现在完成时",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "用英语同步修复日志，通知伙伴哪些页已扫描、哪些插图尚未装订，处理缺页的航海图册。",
+      "feedback": "漏听 not，图册未完成就送去展览，翻到插图只见空框。",
+      "transfer": "换成一批分卷书，用更新后的完成状态重新派工，既不漏页也不重复扫描。",
+      "requires": [
+        "EN2-10"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "EN2-12",
+      "section": "Unit 8 Making a Difference",
+      "name": "表达可提供的帮助",
+      "principle": "offer to do 主动表示愿做某事，help somebody with something 指明帮助谁处理什么事；提议与已完成不同。",
+      "prerequisite": "动作词和对象",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "阅读志愿队英语留言，把愿意缝补的伙伴介绍给破帆船主，收到双方确认后安排交接。",
+      "feedback": "把愿意缝补标成已修好，试航时帆面依旧漏风。",
+      "transfer": "碰到多方需求时重新确认谁帮谁、做什么，把提议、接手和完成分开记录。",
+      "requires": [
+        "EN1-12",
+        "EN2-11"
+      ],
+      "book": "EN2"
+    },
+    {
+      "id": "PH1-01",
+      "section": "第一章 机械运动",
+      "name": "长度和时间的测量",
+      "principle": "长度、时长都可由终读数减初读数得到；先确认量程、分度值和单位。",
+      "prerequisite": "减法和单位换算",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "带着零刻度磨损的尺，给折叠船桨量出恰能通过狭缝的长度。",
+      "feedback": "把终点示数当长度，裁出的桨叶碰到岩壁。",
+      "transfer": "切换到未归零的计时器，准确记录闸门保持开启的时长。",
+      "requires": [],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-02",
+      "section": "第一章 机械运动",
+      "name": "参照物与相对运动",
+      "principle": "同一物体相对于所选参照物的位置随时间改变，就相对该参照物运动。",
+      "prerequisite": "位置变化",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "切换岸上和艇上视角，让机械鳐在行进中的小艇旁保持并排。",
+      "feedback": "把对岸不动当作对船不动，小艇很快甩开伙伴。",
+      "transfer": "小艇变速后，使吊篮相对甲板上的接收圈静止并降落。",
+      "requires": [],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-03",
+      "section": "第一章 机械运动",
+      "name": "平均速度",
+      "principle": "一段路程的平均速度等于总路程除以总时间，途中停留时间也要计入整个行程。",
+      "prerequisite": "比值与时间测量",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "分配航行、停靠和冲刺时间，赶在潮门关闭前抵达。",
+      "feedback": "把不同用时的分段速度直接平均，预报提前而船尾被落闸挡住。",
+      "transfer": "交换高速段与低速段的长度后，重新规划可用的停靠时间。",
+      "requires": [
+        "PH1-01"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-04",
+      "section": "第二章 声现象",
+      "name": "振动与传声介质",
+      "principle": "声音由振动产生，传播需要介质；固体、液体和气体都可传声，真空中声波无法传播。",
+      "prerequisite": "接触和振动",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "水下钟壳仍在振动，接上连到船体的传声杆，叫醒隔舱里的伙伴。",
+      "feedback": "让杆头停在真空间隙外，振动动画可见，接收器却沉默。",
+      "transfer": "在断开的两段实体传声路径间恢复连续介质，隔舱重获节拍。",
+      "requires": [],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-05",
+      "section": "第二章 声现象",
+      "name": "音调与响度",
+      "principle": "频率越高，音调越高；其他条件相同时，振幅越大，发声体产生的声音通常越响。",
+      "prerequisite": "振动快慢与幅度",
+      "difficulty": 1,
+      "mode": "战斗",
+      "action": "机械蟹只追特定音调，调水下发声器引开它，再减小振幅以免惊散鱼群。",
+      "feedback": "只增大振幅，水草摇得更厉害，机械蟹仍守在出口。",
+      "transfer": "换到伙伴呼叫台，用更高音调、更小响度让胆小的伙伴靠近。",
+      "requires": [
+        "PH1-04"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-06",
+      "section": "第二章 声现象",
+      "name": "回声测距",
+      "principle": "同一处收发，声速 v 近似恒定、反射面静止时，垂直往返用时 t 对应单程距离 vt/2。",
+      "prerequisite": "速度与时间",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "用静止艇底的测深回波拼出海床剖面，避开浅礁。",
+      "feedback": "把往返路程当水深，海图标得过深，船底擦到礁石。",
+      "transfer": "切换到空气中的山洞，改用空气声速测正前方石壁的距离。",
+      "requires": [
+        "PH1-03",
+        "PH1-04"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-07",
+      "section": "第三章 物态变化",
+      "name": "熔化与凝固",
+      "principle": "一定压强下纯晶体在熔点熔化吸热，在凝固点凝固放热，固液共存发生相变时温度可保持不变。",
+      "prerequisite": "温度与物态",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "在模拟冷舱调配冰袋，观察剩冰比例，决定何时更换。",
+      "feedback": "只看温度没上升就以为冰还很多；最后一块冰消失后舱温迅速上升。",
+      "transfer": "换成蓄冷工厂，依据水与冰的比例而非温度平台判断冻结是否完成。",
+      "requires": [],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-08",
+      "section": "第三章 物态变化",
+      "name": "蒸发吸热",
+      "principle": "蒸发在液体表面发生并吸热；其他条件相同时，扩大表面积或加快表面空气流动通常会加快蒸发。",
+      "prerequisite": "液态与气态",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "打开湿布散热翼，调风向，给连续运行的测绘仪降温。",
+      "feedback": "把布叠成厚卷，水虽多，展开面积小，温度下降慢。",
+      "transfer": "风扇停机后改用多片薄翼，在同等水量下保持设备运行更久。",
+      "requires": [],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-09",
+      "section": "第三章 物态变化",
+      "name": "液化与露水",
+      "principle": "水蒸气遇到足够冷的表面可液化成小水滴，液化过程放热。",
+      "prerequisite": "气态与液态",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "把冷凝片移到潮湿气流中，调节斜面，让露珠汇入收集槽。",
+      "feedback": "只摆出集水槽却把冷片置于暖区，气流通过而几乎无水滴。",
+      "transfer": "换到起雾的观测窗，升高玻璃表面温度，令新雾滴不再形成。",
+      "requires": [
+        "PH1-08"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-10",
+      "section": "第四章 光现象",
+      "name": "光的直线传播",
+      "principle": "在同种均匀透明介质中，光沿直线传播；不透明物遮挡光路可形成影子。",
+      "prerequisite": "点与直线",
+      "difficulty": 1,
+      "mode": "战斗",
+      "action": "机械岗哨用探照灯扫视海湾，转动小艇的船帆，把护送中的伙伴藏进帆影。",
+      "feedback": "拿小艇到伙伴的距离当唯一标准，灯光斜射时影子偏开，岗哨开始追踪。",
+      "transfer": "移动发光小艇，使错位窗孔和岸边接收器落在同一光路。",
+      "requires": [],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-11",
+      "section": "第四章 光现象",
+      "name": "光的反射",
+      "principle": "法线是过入射点且垂直镜面的直线。入射光线、反射光线和法线共面；入射角与反射角相等，都从法线量起。反射光路可逆。",
+      "prerequisite": "垂线与角度",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "转动镜面，让光束绕过岩柱点亮熄灭的航标，把小艇引回港。",
+      "feedback": "把镜面当成法线去平分光源与目标方向的夹角，反射光转向了目标的反侧。",
+      "transfer": "换入射方向、隐藏辅助线，重新点亮偏置航标；再对调收发端复用光路。",
+      "requires": [
+        "PH1-10"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-12",
+      "section": "第四章 光现象",
+      "name": "平面镜成像",
+      "principle": "平面镜成正立、等大的虚像，物与像关于镜面对称，像在反射光反向延长线的交点处，光屏接不到该像。",
+      "prerequisite": "反射与垂直平分",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "追踪镜中伙伴的像，沿垂直镜面的方向在镜前等距处投下救援圈。",
+      "feedback": "把虚像当实体追到镜后，救援圈落空。",
+      "transfer": "镜面倾斜、伙伴换位后，从新像的位置反推出真实藏身点。",
+      "requires": [
+        "PH1-11",
+        "MA1-07"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-13",
+      "section": "第四章 光现象",
+      "name": "空气与水之间的折射",
+      "principle": "光从空气斜射入水时向法线偏折；从水斜射入空气且发生折射时偏离法线，垂直入射方向不变。",
+      "prerequisite": "法线与光线方向",
+      "difficulty": 2,
+      "mode": "战斗",
+      "action": "趁机械蟹张开外壳，转动岸边探照灯，让折入水中的光束照亮它的休眠开关。",
+      "feedback": "把空气中的光路直线延长，水下光斑落在更靠近入射点正下方的位置。",
+      "transfer": "把发光端移到水下，在能射出的角度范围内重建反向光路。",
+      "requires": [
+        "PH1-10"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-14",
+      "section": "第四章 光现象",
+      "name": "白光的色散",
+      "principle": "白光由多种色光组成，普通玻璃三棱镜对不同色光的偏折程度不同，可把白光展开成光谱。",
+      "prerequisite": "光的折射",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "转动色散棱镜，把白光分成色带，同时给不同颜色的航标供光。",
+      "feedback": "只换成单色光源，转动再多次也只有一种色光。",
+      "transfer": "改变棱镜朝向，重新布置接收器以接住红、紫两端色带。",
+      "requires": [
+        "PH1-13"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-15",
+      "section": "第五章 透镜及其应用",
+      "name": "会聚与发散",
+      "principle": "空气中常见玻璃凸透镜使平行于主光轴的光会聚于焦点，凹透镜使这束光发散。",
+      "prerequisite": "折射与平行线",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "为信号塔装配透镜，让平行光束进入小型光电接收头。",
+      "feedback": "误装凹透镜，光斑随距离扩大，接收头只截到少量光。",
+      "transfer": "更换焦距后移动接收头，使光斑重新缩到最小。",
+      "requires": [
+        "PH1-13"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-16",
+      "section": "第五章 透镜及其应用",
+      "name": "凸透镜成实像",
+      "principle": "薄凸透镜物距 u＞2f 时成倒立缩小实像，f＜u＜2f 时成倒立放大实像，u＝2f 时等大；f 为焦距。",
+      "prerequisite": "焦距与物距",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "把透光海图投到舱壁，调节物距和屏距得到清晰放大的整湾航线。",
+      "feedback": "原稿推到两倍焦距外，调清楚后图像反而更小。",
+      "transfer": "改装成缩小拍摄的相机，调换物与屏的角色并重新对焦。",
+      "requires": [
+        "PH1-15"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-17",
+      "section": "第五章 透镜及其应用",
+      "name": "凸透镜成虚像",
+      "principle": "正物距小于焦距时，凸透镜形成正立放大的虚像，可透镜观察，光屏接不到。",
+      "prerequisite": "焦距与成像",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "直接透过凸透镜找出齿轮裂纹，调整镜片到零件的距离。",
+      "feedback": "把眼前的放大像投向光屏，屏上始终找不到清晰裂纹。",
+      "transfer": "换用更短焦距的镜片，在另一枚贝壳上辨认细小生长纹。",
+      "requires": [
+        "PH1-15"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-18",
+      "section": "第六章 质量与密度",
+      "name": "质量的测量",
+      "principle": "质量表示物体所含物质的多少；称量容器和物体的总质量后，减去同一空容器质量可得净质量。",
+      "prerequisite": "质量单位与减法",
+      "difficulty": 1,
+      "mode": "经营",
+      "action": "给补给箱称重，分别登记总载重和可用于分配的净物资质量。",
+      "feedback": "按总质量分配食物，最后一个岛只能收到空箱。",
+      "transfer": "换用轻重不同的容器，仍能分装等质量的物资。",
+      "requires": [],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-19",
+      "section": "第六章 质量与密度",
+      "name": "密度与材料比较",
+      "principle": "均匀物质密度 ρ＝m/V；在相同条件下，同种均匀材料的实心样块质量与体积成正比。",
+      "prerequisite": "质量、体积和比值",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "把大小不同的实心矿片称重测体积，给同材质零件分组。",
+      "feedback": "只按轻重分拣，大块轻质材料和小块高密度材料被放在一起。",
+      "transfer": "换成相同体积但不同质量的样块，重新按单位体积质量配对。",
+      "requires": [
+        "PH1-18"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH1-20",
+      "section": "第六章 质量与密度",
+      "name": "排水法测体积",
+      "principle": "不溶、不吸水的实心物体完全浸入水中且无附着气泡时，量筒水面前后示数差等于其体积。",
+      "prerequisite": "体积刻度和密度",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "先称干燥的不规则矿石，再量排水体积，为修船厂挑出符合密度要求的压舱石。",
+      "feedback": "只浸一部分使测得体积偏小，推算的密度虚高。",
+      "transfer": "改用更小的金属零件，合并多枚同材质零件一次测量，复现相近密度。",
+      "requires": [
+        "PH1-19"
+      ],
+      "book": "PH1"
+    },
+    {
+      "id": "PH2-01",
+      "section": "第七章 力",
+      "name": "力的三要素",
+      "principle": "力的大小、方向和作用点都会影响作用效果；力可使物体发生形变或改变运动状态。",
+      "prerequisite": "位置与方向",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "给侧开闸门挪动推杆接头，调推力方向，用小电机把门打开。",
+      "feedback": "推力虽大却沿门板指向转轴，门纹丝不动。",
+      "transfer": "开门轴换到另一边，在相同电量下重新布置接头和推力方向。",
+      "requires": [],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-02",
+      "section": "第七章 力",
+      "name": "弹力与伸长",
+      "principle": "在弹性限度内，理想弹簧的伸长量与所受拉力成正比；伸长量是受拉长度与原长之差。",
+      "prerequisite": "测长与比例",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "挂上已知载荷，给救援绞车的弹簧拉力指示器标零并刻度。",
+      "feedback": "把弹簧总长当伸长量，卸空后仪表仍报警。",
+      "transfer": "换用原长不同、劲度也不同的弹簧，重新校零并用已知拉力定标。",
+      "requires": [
+        "PH1-01"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-03",
+      "section": "第七章 力",
+      "name": "重力与质量",
+      "principle": "地面附近重力方向竖直向下，大小 G＝mg；同一地点 g 近似不变，质量用千克、重力用牛顿。",
+      "prerequisite": "质量与力的单位",
+      "difficulty": 1,
+      "mode": "推演",
+      "action": "在倾斜甲板上挂铅垂线，按货物的重力挑出量程足够的静止吊秤。",
+      "feedback": "把重力方向画成垂直甲板，吊钩实际偏向舱壁。",
+      "transfer": "甲板向另一侧倾斜且货物增重，重新对准挂点并保持吊秤在量程内。",
+      "requires": [
+        "PH1-18",
+        "PH2-01"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-04",
+      "section": "第八章 运动和力",
+      "name": "惯性与运动状态",
+      "principle": "物体不受力或合力为零时保持静止或匀速直线运动；惯性是物体的属性，质量越大惯性越大。",
+      "prerequisite": "速度和力",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "让小艇在近似无阻力的滑道上关掉推进器滑行，提前反推停靠。",
+      "feedback": "到泊位才断电，艇继续越过缆桩。",
+      "transfer": "装入更重货物后保持初速和制动力不变，提前启动制动以停入同一泊位。",
+      "requires": [
+        "PH1-03",
+        "PH2-01"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-05",
+      "section": "第八章 运动和力",
+      "name": "二力平衡",
+      "principle": "作用在同一物体上的两个力大小相等、方向相反、作用在同一直线上时平衡。",
+      "prerequisite": "力的三要素",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "两艇从两侧拉住静止的浮架，调绳方向和张力，给中央吊机留出作业时间。",
+      "feedback": "两绳等力反向但不共线，浮架原地旋转。",
+      "transfer": "换到偏心挂点后，在新位置重排两绳，保持浮架既不平移也不转动。",
+      "requires": [
+        "PH2-01"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-06",
+      "section": "第八章 运动和力",
+      "name": "滑动摩擦力",
+      "principle": "在常见干燥接触面的模型中，滑动摩擦力与压力和接触面粗糙程度有关，方向阻碍相对滑动。",
+      "prerequisite": "压力与相对运动",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "改装传送带末端的制动夹，调夹紧程度和衬垫，让滑动货箱停在缓冲区。",
+      "feedback": "只给夹面换更光滑的衬垫，滑动距离反而增大。",
+      "transfer": "保持衬垫不变，只调夹紧程度，让另一种货箱滑到指定位置。",
+      "requires": [
+        "PH2-01",
+        "PH1-02"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-07",
+      "section": "第八章 运动和力",
+      "name": "同一直线上的二力合成",
+      "principle": "共线同向二力大小相加，反向相减；反向且不等大时合力沿较大力的方向。",
+      "prerequisite": "方向与有理数加减",
+      "difficulty": 1,
+      "mode": "战斗",
+      "action": "与机械蟹沿直线争夺漂浮的电芯，观察它的牵引强度，在它卸力时开推进器夺回电芯。",
+      "feedback": "两边等力时以为合力翻倍，原本静止的电芯仍停在中央。",
+      "transfer": "换成两艘同向拖船，在一台发动机降功率时重新分配推力，保持原合力。",
+      "requires": [
+        "PH2-01"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-08",
+      "section": "第九章 压强",
+      "name": "固体压强",
+      "principle": "受力均匀时 p＝F/S，F 为垂直压力，S 为实际受力面积；压力一定时，受力面积越大压强越小。",
+      "prerequisite": "面积与力",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "给重型搬运机装宽脚掌，穿过承载力有限的滩涂。",
+      "feedback": "脚掌看着宽但只有尖齿触地，搬运机仍往下陷。",
+      "transfer": "换成只许铺垫板的路段，让载货量更大的车通过而不超过地面压强上限。",
+      "requires": [
+        "PH2-01"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-09",
+      "section": "第九章 压强",
+      "name": "液体压强与深度",
+      "principle": "密度均匀的静止液体产生的压强 p＝ρgh，h 从自由液面竖直向下量；同种液体同一深度压强相同。",
+      "prerequisite": "密度与竖直距离",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "沿弯曲水道分层布置压力传感器，守住潜舱的耐压界限。",
+      "feedback": "把斜坡路程当水深，传感器比预计低压许多。",
+      "transfer": "转入密度更大的盐水池，把同一压强报警点移到更浅处。",
+      "requires": [
+        "PH1-19",
+        "PH2-08"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-10",
+      "section": "第九章 压强",
+      "name": "大气压与抽水",
+      "principle": "开口水池上方的大气压可把水推向低压的泵腔；理想静止水柱的压强差为 ρgh，吸水高度有限。",
+      "prerequisite": "压强差",
+      "difficulty": 3,
+      "mode": "建造",
+      "action": "给活塞泵封住漏缝，布置只允许顺向流动的阀片，把池水送进高槽。",
+      "feedback": "吸水管漏气使内外压强接近，拉动活塞也提不起水柱。",
+      "transfer": "进水高度过大时，把泵移近水面，恢复进水而不盲目增大行程。",
+      "requires": [
+        "PH2-09"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-11",
+      "section": "第十章 浮力",
+      "name": "阿基米德原理",
+      "principle": "静止液体中，物体所受浮力大小等于排开液体的重力，即 F浮＝ρ液gV排。",
+      "prerequisite": "液体密度和重力",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "给沉箱加装空心浮筒，逐步增大排水体积，让吊机刚好提得动。",
+      "feedback": "拿未入水的整只浮筒体积估算，实际获得的浮力不足。",
+      "transfer": "换成密度不同的水域，调整浸入体积，保持吊绳张力接近原值。",
+      "requires": [
+        "PH2-03",
+        "PH2-09"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-12",
+      "section": "第十章 浮力",
+      "name": "浮沉与悬浮",
+      "principle": "只受重力、浮力且由静止释放时，浮力大于重力则上浮，小于则下沉；浸没且二力平衡可悬浮。",
+      "prerequisite": "二力平衡",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "固定外壳体积，向压载舱进排水，使探测器从海床上方静止释放后悬停。",
+      "feedback": "一味排水减重，探测器穿过观测层浮到水面。",
+      "transfer": "换到淡水区，重新调压载量，在目标层静止释放后保持深度。",
+      "requires": [
+        "PH2-05",
+        "PH2-11"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-13",
+      "section": "第十章 浮力",
+      "name": "漂浮与密度计",
+      "principle": "同一密度计竖直自由漂浮时浮力等于自身重力；液体密度越大，它排开液体的体积越小。",
+      "prerequisite": "浮力与漂浮",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "在两个已知密度的盐池给细杆密度计标线，沿水道追踪淡水入口。",
+      "feedback": "把浸入更深的一侧当作高密度区，航线偏离淡水源。",
+      "transfer": "更换配重后重新标定，并凭不同浸入深度排出三个样池的密度顺序。",
+      "requires": [
+        "PH2-11",
+        "PH2-12"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-14",
+      "section": "第十一章 功和机械能",
+      "name": "机械功",
+      "principle": "恒力沿运动方向作用且物体沿该方向通过距离 s 时，功 W＝Fs；只施力而物体无位移则此力不做机械功。",
+      "prerequisite": "力与距离",
+      "difficulty": 1,
+      "mode": "经营",
+      "action": "用相同牵引力比较两条平直拖运线，给牵引机安排机械功预算。",
+      "feedback": "把推着卡死的闸门等同于移动货箱，闸门未动，输出机械功表仍为零。",
+      "transfer": "沿竖直方向匀速提升两批货物，在质量与高度间调配相同的克服重力做功额度。",
+      "requires": [
+        "PH2-03"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-15",
+      "section": "第十一章 功和机械能",
+      "name": "功率",
+      "principle": "平均功率 P＝W/t，表示做功的快慢；完成相同功，用时越短，平均功率越大。",
+      "prerequisite": "机械功与时间",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "给两台不同功率的吊机分货，让同一批箱子赶上离港时间。",
+      "feedback": "以为总功相同就一定同时完成，小功率吊机前积起长队。",
+      "transfer": "更换起吊高度和期限，选择输出功率足够且闲置最少的机群。",
+      "requires": [
+        "PH2-14"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-16",
+      "section": "第十一章 功和机械能",
+      "name": "动能与重力势能",
+      "principle": "质量相同时，速度越大动能越大，相对同一参考面越高重力势能越大；只有二者相互转化时机械能守恒。",
+      "prerequisite": "速度、质量与高度",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "把滑车从不同高度静止放下，穿过低谷登上对岸，观察能量条转换。",
+      "feedback": "以为只要坡更陡就能冲到高于起点的位置，滑车在坡上折返。",
+      "transfer": "给轨道增加摩擦后重新安排出发高度或额外动力，越过原来的坡顶。",
+      "requires": [
+        "PH2-14"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-17",
+      "section": "第十二章 简单机械",
+      "name": "杠杆与力臂",
+      "principle": "力臂是支点到力的作用线的垂直距离；两个力使杠杆向相反方向转动时，平衡条件为 F₁l₁＝F₂l₂。",
+      "prerequisite": "垂线与力的作用点",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "移动吊臂配重并改变牵索方向，使左右力矩相抵，稳定对接小艇。",
+      "feedback": "把斜拉绳的挂点到支点距离当力臂，实际转动效果太小。",
+      "transfer": "换成弯杆和不同牵引角，依靠垂直距离重新获得平衡。",
+      "requires": [
+        "PH2-01"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-18",
+      "section": "第十二章 简单机械",
+      "name": "杆秤的刻度",
+      "principle": "水平平衡时，固定秤钩和支点，已调零的杆秤上，待测物重力的增量与秤砣相对零点的移动量成正比。",
+      "prerequisite": "杠杆平衡",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "先空秤调零，再挂标准货物，移动秤砣给鱼市杆秤刻线。",
+      "feedback": "把支点直接当零刻度，空盘重量使每笔交易都偏多。",
+      "transfer": "换重一些的盘后重定零点，保证同一件货的读数保持不变。",
+      "requires": [
+        "PH2-17"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-19",
+      "section": "第十二章 简单机械",
+      "name": "滑轮组的省力与距离",
+      "principle": "理想滑轮组匀速提升时，n 段竖直绳共同承重，拉力为物重的 1/n，自由端移动距离为提升高度的 n 倍。",
+      "prerequisite": "力的合成与功",
+      "difficulty": 3,
+      "mode": "建造",
+      "action": "在卷筒容量和电机拉力都有限时绕绳，把货篮吊上平台。",
+      "feedback": "多绕几段虽省力，卷筒收满时货篮却只升了一半。",
+      "transfer": "把目标平台升高，重新选择既够省力又能收完绳的绕法。",
+      "requires": [
+        "PH2-07",
+        "PH2-14"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "PH2-20",
+      "section": "第十二章 简单机械",
+      "name": "机械效率",
+      "principle": "机械效率 η＝有用功/总功；有额外功时效率小于 100%，省力和高效率是不同指标。",
+      "prerequisite": "机械功与比值",
+      "difficulty": 3,
+      "mode": "经营",
+      "action": "同批货提升到同一高度，记录各滑轮组的拉力和收绳长度，选出耗功少的方案。",
+      "feedback": "只挑最省力的重滑轮组，额外提升动滑轮使总功反而增加。",
+      "transfer": "换一批更轻的货物和不同动滑轮质量，再据有用功与总功重排设备。",
+      "requires": [
+        "PH2-14",
+        "PH2-19"
+      ],
+      "book": "PH2"
+    },
+    {
+      "id": "GE1-01",
+      "section": "第一章 疆域",
+      "name": "雷州半岛的海陆位置",
+      "principle": "雷州半岛向南伸入南海，西临北部湾，隔琼州海峡与海南岛相望。",
+      "prerequisite": "半岛、海峡与方向",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "转动海图对准罗盘，从半岛西岸出发追踪南端海峡的补给航线",
+      "feedback": "把半岛当岛试着绕行北端，探测艇在陆地前停住",
+      "transfer": "在旋转的陌生地图按陆地连接处区分半岛和海岛",
+      "requires": [],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-02",
+      "section": "第一章 人口",
+      "name": "密度与总量",
+      "principle": "人口密度等于人口数除以面积；我国人口分布总体东南密、西北疏。",
+      "prerequisite": "除法与面积单位",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "用同一服务半径配置流动书船，兼顾稠密港和散居村",
+      "feedback": "人口相同便照搬紧凑港区的站点布局，散居村的边缘居民走不到船站",
+      "transfer": "区域边界重画后按密度和可达性重排巡回站",
+      "requires": [],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-03",
+      "section": "第一章 民族",
+      "name": "交错分布",
+      "principle": "我国各民族分布呈大散居、小聚居、交错杂居的特点；区域分布不能决定个人身份。",
+      "prerequisite": "图例与分布图",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "邀请沿途社区自愿提供多语地名，为同一港的渡口录制多种叫法",
+      "feedback": "一地只留一种称呼，部分老船员的航线检索失效",
+      "transfer": "在新河口按当地记录保留并存的地名而不按族名猜人",
+      "requires": [],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-04",
+      "section": "第二章 地形",
+      "name": "地势与水流",
+      "principle": "我国地势总体西高东低，呈阶梯状；河流流向还受局部高差和分水岭约束。",
+      "prerequisite": "等高线与高程",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "沿立体沙盘放漂流瓶追踪到海路径，用垭口转运货物",
+      "feedback": "只看东方直划航线，瓶子沿谷地拐向支流",
+      "transfer": "在南北走向的山谷中依实测高程判断下游",
+      "requires": [],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-05",
+      "section": "第二章 气候",
+      "name": "季风与降水",
+      "principle": "我国东部季风区夏季受来自海洋的湿润气流影响，降水多集中在暖季，具体雨季因地而异。",
+      "prerequisite": "月降水量图",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "按两座港的多年逐月雨量，安排露天工坊和雨水仓轮换",
+      "feedback": "把年雨量平摊，旱月缺水、雨月溢流",
+      "transfer": "换成雨季错开的两港，重新错峰调度",
+      "requires": [],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-06",
+      "section": "第二章 河流与湖泊",
+      "name": "河湖调蓄",
+      "principle": "与河流相通的湖泊在有可用库容时可暂存部分来水，削减下游洪峰；作用受水位限制。",
+      "prerequisite": "水位与容积",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "在河道模型保留通湖水道，比较洪峰到港的时刻与高度",
+      "feedback": "填湖换仓库，洪峰更早抵达低码头",
+      "transfer": "上游来水相同但湖泊接近满水时重新分配蓄水空间",
+      "requires": [
+        "GE1-04"
+      ],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-07",
+      "section": "第三章 土地资源",
+      "name": "土地利用与坡度",
+      "principle": "地形、水热和土壤影响土地利用；陡坡裸露会加重地表径流冲刷。",
+      "prerequisite": "坡度和植被",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "按坡度和土壤重建岛上果园、农田和护坡林",
+      "feedback": "清空陡坡扩田，雨后泥沙压住下层水渠",
+      "transfer": "另一座岛平地更少，保留坡林并利用已有缓坡梯田",
+      "requires": [
+        "GE1-04"
+      ],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-08",
+      "section": "第三章 水资源",
+      "name": "水资源时空差异",
+      "principle": "水库主要调节用水时间，跨流域调水改变空间分配；两者都受水源总量制约。",
+      "prerequisite": "降水与径流",
+      "difficulty": 3,
+      "mode": "经营",
+      "action": "在季节缺水港建蓄水仓，在邻岛有余量时共享船运水并削减漏损",
+      "feedback": "两港都缺水却互相调水，总储量不增且耗去航程",
+      "transfer": "连续两年少雨时调整需求而非一味加仓",
+      "requires": [
+        "GE1-05"
+      ],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-09",
+      "section": "第三章 海洋资源",
+      "name": "渔场与休渔",
+      "principle": "渔业资源可更新但更新有速度限制，合理的休渔和栖息地保护有利于补充种群。",
+      "prerequisite": "生物生活史",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "让船队在模拟休渔季改运物资，给幼鱼群留出生长水域",
+      "feedback": "复航后集中捕尽亲鱼，下一季鱼群补充量下降",
+      "transfer": "面对繁殖季不同的新鱼群，调整轮休窗口与捕捞强度",
+      "requires": [],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-10",
+      "section": "第三章 矿产资源",
+      "name": "矿物与回收",
+      "principle": "矿产资源在人的时间尺度上不可再生，回收能减少对新增开采的需求，但有损耗。",
+      "prerequisite": "可再生与不可再生",
+      "difficulty": 1,
+      "mode": "建造",
+      "action": "拆旧浮标回收铜材，给维修坞补齐导线",
+      "feedback": "按原重量排满订单，分拣损耗使最后一座灯塔断料",
+      "transfer": "换成损耗率不同的铝壳船，安排回收量与备料",
+      "requires": [],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-11",
+      "section": "第四章 农业",
+      "name": "农业因地制宜",
+      "principle": "水热条件和地形限制农作物分布，市场及交通也会影响种植选择。",
+      "prerequisite": "作物生长期",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "用温度、降水和渡船班次分配雷州半岛模拟农场的菠萝园与冷库",
+      "feedback": "只看售价在寒冷地块扩种，收成赶不上交货季",
+      "transfer": "换成热量足但运输慢的产区，配加工设施减少鲜果损耗",
+      "requires": [
+        "GE1-05",
+        "GE1-07"
+      ],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-12",
+      "section": "第四章 工业",
+      "name": "工业区位",
+      "principle": "原料、能源、交通、市场和环境容量共同影响工业布局，不同行业权重不同。",
+      "prerequisite": "货物流向",
+      "difficulty": 3,
+      "mode": "建造",
+      "action": "将船材加工和精密仪器维修分设在货港与技术中心，规划转运",
+      "feedback": "都挤在最廉价地块，重货转运堵塞且维修工位闲置",
+      "transfer": "港口外移后依据新物流和人才分布调整厂址",
+      "requires": [
+        "GE1-10"
+      ],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-13",
+      "section": "第四章 交通运输",
+      "name": "货运方式组合",
+      "principle": "水运适合部分大宗、低时效货物；公路机动，铁路适合大运量陆运，选路还要计入换装时间。",
+      "prerequisite": "地图距离与时刻表",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "分派钢梁、鲜果和应急零件，在渡轮、货列和短途车之间接驳",
+      "feedback": "只挑单位运价低的船，换装误点使鲜果错过集市",
+      "transfer": "封闭一处铁路接点后，用不同组合同时控制超时和运费",
+      "requires": [
+        "GE1-01"
+      ],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-14",
+      "section": "第五章 自然灾害与防灾减灾",
+      "name": "风险空间分布",
+      "principle": "相同强度的自然现象在不同人口、设施分布和防护条件下可能造成不同损失。",
+      "prerequisite": "地势与专题地图",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "在风暴回放上叠加地势、人口和码头资产，为模型港优先改造薄弱点",
+      "feedback": "只盯风力最大处，较弱风区的密集低岸仍有大批货物受淹",
+      "transfer": "潮位相同但聚落搬迁后，随暴露变化重排改造次序",
+      "requires": [
+        "GE1-02",
+        "GE1-04"
+      ],
+      "book": "GE1"
+    },
+    {
+      "id": "GE1-15",
+      "section": "第五章 环境保护与发展",
+      "name": "红树林与岸线",
+      "principle": "适生潮滩上的红树林可削弱部分波浪、固持泥沙并提供栖息地；生态修复需匹配潮位与底质。",
+      "prerequisite": "潮间带与生境",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "在湾口沙盘保留原生泥滩与林带，让栈道绕开幼鱼浅湾",
+      "feedback": "把整片裸滩都改造为林地，依赖开阔泥滩觅食的候鸟减少",
+      "transfer": "换成裸岩岸和泥质湾共存的海岛，保护不同岸段原有生境",
+      "requires": [
+        "GE1-09",
+        "GE1-14"
+      ],
+      "book": "GE1"
+    },
+    {
+      "id": "GE2-01",
+      "section": "第六章 中国的地理差异",
+      "name": "四大地理区域",
+      "principle": "划分北方、南方、西北、青藏地区需综合考虑气候、地形与人类活动，区域内部仍有差异。",
+      "prerequisite": "中国地形与气候图",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "用温度、干湿和高程三层地图解开失去标记的伙伴旅行日记",
+      "feedback": "只按纬度拼路线，同纬度高原和沿海的季节景象对不上",
+      "transfer": "新日记缺一层资料时用植被或农事补证并保留不确定区",
+      "requires": [
+        "GE1-04",
+        "GE1-05"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-02",
+      "section": "第六章 中国的地理差异",
+      "name": "秦岭—淮河过渡带",
+      "principle": "秦岭—淮河一线大致接近我国一月平均气温0℃等温线和年降水量800毫米等降水量线，两线并非处处重合。",
+      "prerequisite": "等值线与平均值",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "调透明度叠合两条气候线，给跨界货站配弹性冬季运力",
+      "feedback": "画成完全重合的硬边界，线旁站点的逐月数据与预排班次冲突",
+      "transfer": "换一年气候资料仍能区分长期分界与年度波动",
+      "requires": [
+        "GE2-01"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-03",
+      "section": "第七章 北方地区",
+      "name": "旱作与水源",
+      "principle": "北方以旱地农业为主，但不同产区热量和降水差异显著，部分地区春季需水紧张。",
+      "prerequisite": "水资源季节变化",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "按华北平原模拟灌区的雨量与作物需水曲线分配春季水仓",
+      "feedback": "照搬南方稻作布局，播种季取水量超过可用水",
+      "transfer": "转到东北产区时结合积温和无霜期重定农时",
+      "requires": [
+        "GE1-08",
+        "GE2-01"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-04",
+      "section": "第七章 东北三省",
+      "name": "黑土与耕作",
+      "principle": "东北平原部分地区黑土肥沃、地势开阔，适合机械化耕作；表土流失会损害长期产能。",
+      "prerequisite": "土壤与侵蚀",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "在黑土农场保留覆盖带和农机通道，兼顾当季产量与土层厚度",
+      "feedback": "为追求连片田块清掉覆盖，风雨回放中表土逐年变薄",
+      "transfer": "更换坡向与风向后调整保护带布局",
+      "requires": [
+        "GE1-07"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-05",
+      "section": "第七章 黄土高原",
+      "name": "沟壑与水土保持",
+      "principle": "疏松黄土、集中降雨和坡面植被不足等因素叠加，易发生水土流失；治理需兼顾坡面和沟道。",
+      "prerequisite": "径流和泥沙",
+      "difficulty": 3,
+      "mode": "建造",
+      "action": "先在坡顶与坡面恢复适生植被，再在合适沟段拦沙，保持谷口渡埠畅通",
+      "feedback": "只在谷口清淤，下一场雨泥沙又堵住渡埠",
+      "transfer": "在降雨更集中的支沟重选上游治理位置并检验出沙量",
+      "requires": [
+        "GE1-07"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-06",
+      "section": "第七章 北京",
+      "name": "城市职能与保护",
+      "principle": "北京兼具政治、文化、国际交往和科技创新中心等职能，城市建设需要兼顾历史风貌保护。",
+      "prerequisite": "功能区与线路图",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "在城市模型绕开古建筑保护区，连接博物馆、大学和会展站点",
+      "feedback": "直线穿越老街，缩短车程却破坏连续的历史街景",
+      "transfer": "新展馆迁址后利用换乘维持老城与新区联系",
+      "requires": [],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-07",
+      "section": "第八章 南方地区",
+      "name": "水热与作物熟制",
+      "principle": "南方多数地区温暖湿润，水田广布；可种植季数受热量、水分和作物生长期制约。",
+      "prerequisite": "积温与生长期",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "让平原与山地村庄共享农机，按各地热量窗口轮流收割水稻",
+      "feedback": "把低地复种计划照搬到高处，后一季稻谷尚未成熟就降温",
+      "transfer": "换成生长期不同的品种后重排跨村农机班次",
+      "requires": [
+        "GE1-11"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-08",
+      "section": "第八章 长江三角洲地区",
+      "name": "水网与城市协作",
+      "principle": "长江三角洲地势低平、河网密布，便捷的综合交通加强了城市间分工与联系。",
+      "prerequisite": "运输方式组合",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "把零件厂、设计室和装配港接入水陆联运，合造浮桥",
+      "feedback": "工厂直线相距不远却隔江，未留转运时间使总装停等",
+      "transfer": "桥梁检修时改用分批水运维持装配节拍",
+      "requires": [
+        "GE1-13"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-09",
+      "section": "第八章 香港和澳门",
+      "name": "区域互补",
+      "principle": "港澳与祖国内地在服务、产业、客源和生活物资等方面联系紧密，具体分工随时间变化。",
+      "prerequisite": "区域分工",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "依据给定年份的订单和航线，让珠江口不同港站共同筹办海洋展",
+      "feedback": "只设计商品单向流动，展会缺客运接驳和专业服务",
+      "transfer": "改成另一年份的产业资料后重排双向客货流",
+      "requires": [
+        "GE2-08"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-10",
+      "section": "第八章 台湾省",
+      "name": "山地与聚落",
+      "principle": "台湾岛山地广布、西部平原相对广阔，平原是人口和城市集中分布的地区。",
+      "prerequisite": "分层设色地形图",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "沿台湾岛地形模型追踪旧铁路与主要城镇的联系，复原旅途相册",
+      "feedback": "用直线等距离推定城镇，路线穿过大片陡峻山区",
+      "transfer": "换到另一座山地岛，用坡度与人口图共同校验路线",
+      "requires": [
+        "GE1-02",
+        "GE1-04"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-11",
+      "section": "第九章 西北地区",
+      "name": "干旱与植被梯度",
+      "principle": "西北地区深居内陆并受山地阻隔，整体较干旱，植被通常随降水变化而呈现差异。",
+      "prerequisite": "海陆位置与地形",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "沿东西样带记录草原、荒漠草原与荒漠景象，为移动观测站选补给点",
+      "feedback": "仅按东西距离估水，忽略山麓和绿洲的局部水源",
+      "transfer": "在雨影区叠加河网，修正一条与整体梯度不符的路线",
+      "requires": [
+        "GE2-01"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-12",
+      "section": "第九章 塔里木盆地",
+      "name": "绿洲的水量约束",
+      "principle": "塔里木盆地边缘绿洲多依赖山地降水和冰雪融水补给的河流等水源，取水过多会影响下游生态。",
+      "prerequisite": "内流河与水量收支",
+      "difficulty": 3,
+      "mode": "经营",
+      "action": "让上游农田与下游胡杨林共享模拟河流，按来水调整灌溉面积",
+      "feedback": "山口截走全部来水，下游林带逐年萎缩",
+      "transfer": "枯水年保留生态用水并重设种植规模",
+      "requires": [
+        "GE1-08",
+        "GE2-11"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-13",
+      "section": "第十章 青藏地区",
+      "name": "高寒与河谷农业",
+      "principle": "青藏高原海拔高、热量不足，部分较低河谷因热量和水源条件较好而集中发展种植业。",
+      "prerequisite": "海拔与气温",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "沿高原实景剖面追踪青稞村，给巡回集市寻找河谷停靠点",
+      "feedback": "只按日照时长将农场放上高地，生长期温度不足",
+      "transfer": "在另一条高原河谷用实测气温排除过冷坡段",
+      "requires": [
+        "GE2-01"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-14",
+      "section": "第十章 三江源地区",
+      "name": "源区与下游",
+      "principle": "三江源是长江、黄河、澜沧江的源区，湿地具有涵养水源等作用，不同水系由分水岭分隔。",
+      "prerequisite": "流域与分水岭",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "从三个上游湿地释放虚拟水标，追踪各自会到达的下游观测点",
+      "feedback": "把相邻河源连成一条通道，水标在山脊两侧分流",
+      "transfer": "重新旋转地形后仍能沿真实水系确定各站协作范围",
+      "requires": [
+        "GE1-04",
+        "GE1-06"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "GE2-15",
+      "section": "第十一章 奋进中的中国",
+      "name": "区域协调发展",
+      "principle": "区域协作能发挥各地优势，评价发展还应关注可达性差异、资源消耗和环境影响。",
+      "prerequisite": "区域分工与指标",
+      "difficulty": 3,
+      "mode": "协作",
+      "action": "在内陆站、山村和沿海港共同投资转运网，让偏远站也能收到修船件",
+      "feedback": "只看总货量，中心港繁忙但偏远站的平均等待继续增加",
+      "transfer": "改用班次可靠性和单位货物能耗复核另一条走廊",
+      "requires": [
+        "GE1-13",
+        "GE2-08"
+      ],
+      "book": "GE2"
+    },
+    {
+      "id": "CI1-01",
+      "section": "第一单元 我们都是社会的一员",
+      "name": "社会关系与角色",
+      "principle": "一个人在不同社会关系中可以承担不同角色；个人成长既依靠他人，也能影响共同生活。",
+      "prerequisite": "识别人物关系",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "带新船员沿修船订单找出师傅、邻居和顾客各自提供的帮助，串起断开的补给链。",
+      "feedback": "只盯着最后交货的人，找不到在上游等图纸的木匠。",
+      "transfer": "到新岛后从一张餐桌反向追踪合作关系，说清自己能在哪个环节加入。",
+      "requires": [],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-02",
+      "section": "第一单元 养成亲社会行为",
+      "name": "帮助要回应真实需要",
+      "principle": "合作与分享是亲社会行为，主动了解对方需求、尊重意愿，能避免把自己偏好的帮助强加给别人。",
+      "prerequisite": "识别不同角色",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "先听老船长和小摊主各自的难处，再决定借出小车、提供地图或与人结伴送货。",
+      "feedback": "替所有人直接送货，想学习认路的船长下次仍要等人。",
+      "transfer": "对方谢绝代劳后，能转为示范、借工具或暂不介入，并观察后续独立完成情况。",
+      "requires": [
+        "CI1-01"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-03",
+      "section": "第一单元 营造清朗空间",
+      "name": "辨别网络信息",
+      "principle": "发布前要检查来源、发布时间、上下文和独立证据；热度并不证明真实性，纠错要触达原受众。",
+      "prerequisite": "区分事实与猜测",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "沿港口论坛的转发链找到原图与日期，用本周航拍核实“栈桥已断”的旧帖，再向受影响船队更新。",
+      "feedback": "只在新帖子下纠正，旧消息的订阅者仍在绕远路。",
+      "transfer": "面对剪去前半段的语音，找到完整出处，标明不确定处并让受影响者收到更正。",
+      "requires": [],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-04",
+      "section": "第二单元 维护秩序靠规则",
+      "name": "规则与公共秩序",
+      "principle": "规则通过明确行为边界和预期协调行动；环境变化时，可依程序提出修改建议并听取相关方意见。",
+      "prerequisite": "观察拥堵和等待",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "和渔民试行窄水道分时通行，观察双向等待队列，在议事会上提出轮换或错峰办法。",
+      "feedback": "只给大船优先权，小艇一直等不到通行窗口。",
+      "transfer": "潮汐周期改变后，主动调整时段，让两端都能通行并记录仍有的代价。",
+      "requires": [
+        "CI1-01"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-05",
+      "section": "第二单元 诚实守信",
+      "name": "承诺与变更",
+      "principle": "诚信包含如实说明能力、慎重承诺、履行约定；遇到变化要及时沟通并协商补救。",
+      "prerequisite": "时间和资源估计",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "管理周末修船单，给交期留出材料运输时间；遇延误可提前告知、换件或协商分批交付。",
+      "feedback": "接下所有加急单却不告知冲突，等货船队白跑一趟。",
+      "transfer": "在突然缺料的新工坊，能主动说明受影响订单和可选补救，跟踪变更后的承诺。",
+      "requires": [],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-06",
+      "section": "第二单元 学会依法办事",
+      "name": "证据与合理求助",
+      "principle": "出现争议时要分清事实和主张，妥善保留相关记录，选择适当渠道协商、求助或解决纠纷。",
+      "prerequisite": "核查信息来源",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "两名船员各称领走了对方的货箱，调取双方同意展示的签收单和公共货号，请中立者协助复核。",
+      "feedback": "只看转发截图就给人贴标签，时间缺口让争议双方各执一词。",
+      "transfer": "换成工具租借争议，能区分已证实、待核实与需请成年人帮助处理的内容。",
+      "requires": [
+        "CI1-03"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-07",
+      "section": "第三单元 坚守公平",
+      "name": "公平与差异化需求",
+      "principle": "公平要考虑权利、规则与机会；平均分配是一种办法，但还要看各方能否实际使用资源。",
+      "prerequisite": "比较不同需求",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "分配共用船坞的时段，试听大小船主的安排，比较抽签、轮换和按维修量预留的效果。",
+      "feedback": "统一给十分钟，快修位闲置而重修船总在完工前被迫退出。",
+      "transfer": "新加入只能白天靠岸的船队，能提出可公开解释的调整并检查谁仍难以参与。",
+      "requires": [
+        "CI1-04"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-08",
+      "section": "第三单元 践行平等",
+      "name": "平等参与与便利",
+      "principle": "同等情形应平等对待；为遇到障碍的人提供适当便利有助于实际参与，不应以身份排斥他人。",
+      "prerequisite": "认识参与障碍",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "让不同移动方式的伙伴试玩码头节庆路线，增添缓坡、触觉提示或清晰的替代入口。",
+      "feedback": "所有人都拿到同一张门票，带轮伙伴却停在第一段台阶前。",
+      "transfer": "切换到只能依赖视觉信号的伙伴，提供等效路线并让其自主决定走法。",
+      "requires": [
+        "CI1-07"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-09",
+      "section": "第三单元 社会责任我担当",
+      "name": "责任与角色交接",
+      "principle": "角色、承诺和分工都可能带来责任；承担责任需要考虑能力、代价与可行的交接安排。",
+      "prerequisite": "角色与承诺",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "你同时是摆渡员和观测员，协调值班冲突，与替班者共同确认任务范围和交接时间。",
+      "feedback": "把名字挪到别人的值班格却没确认，换班时瞭望台空了。",
+      "transfer": "换成临时停赛的船长，能把尚未兑现的团队约定逐项交接或重新协商。",
+      "requires": [
+        "CI1-01",
+        "CI1-05"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-10",
+      "section": "第四单元 国家利益高于一切",
+      "name": "短期收益与长远利益",
+      "principle": "国家利益和人民利益在根本上是一致的；眼前的局部收益可能与长远的共同利益发生冲突。",
+      "prerequisite": "区分短期与长期",
+      "difficulty": 3,
+      "mode": "经营",
+      "action": "比较围填浅滩与改造旧码头两种扩港模拟，同时看商户收入、居民出行和鱼群恢复的多年变化。",
+      "feedback": "只看开业首周，新泊位看似最划算，切到长期视图却发现近岸渔获与生计承压。",
+      "transfer": "换到海岛供水议题，能提出兼顾长期供应和当期生活的方案，并说明代价由谁承担。",
+      "requires": [
+        "CI1-07"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-11",
+      "section": "第四单元 认识国家安全",
+      "name": "生态安全与连锁影响",
+      "principle": "生态安全是国家安全的重要组成部分。环境变化可沿生境、资源供给和社区生活产生连锁影响。",
+      "prerequisite": "识别系统联系",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "在海湾沙盘移除或保留不同红树林斑块，追踪幼鱼避护地、岸线和村落的长期变化。",
+      "feedback": "只盯着成鱼当季数量，新一季补充量下降时才发现栖息地断开。",
+      "transfer": "面对另一片湿地，能沿两个以上环节解释影响，并指出还需观察什么。",
+      "requires": [
+        "CI1-10"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI1-12",
+      "section": "第四单元 维护国家安全",
+      "name": "负责任的公共参与",
+      "principle": "关注共同安全要以事实为基础，在能力范围内通过合适渠道反映异常，不把猜测当结论扩散。",
+      "prerequisite": "核实和表达事实",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "用观测站已有的水色图和时间记录向岛上环境人员标记异常，跟进复核结果，给居民更新已知信息。",
+      "feedback": "把反光亮斑说成污染源，调查队被引到错误区域，另一份有效记录没人跟进。",
+      "transfer": "换到海草床退化情境，能分开呈现位置、重复观测与尚不清楚的成因。",
+      "requires": [
+        "CI1-03",
+        "CI1-11"
+      ],
+      "book": "CI1"
+    },
+    {
+      "id": "CI2-01",
+      "section": "第一单元 宪法的内容和作用",
+      "name": "宪法的根本地位",
+      "principle": "我国宪法规定国家生活中的根本问题，具有最高法律效力；法律、行政法规和地方性法规不得同宪法相抵触。",
+      "prerequisite": "区分根本原则和细节",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "在港史馆修复法治展的层叠投影，把受教育的基本权利、具体制度和校船时刻放到不同层次。",
+      "feedback": "把每天开船的具体钟点写成宪法规定，调整班次时整座展馆都错误地触发根本规则变更。",
+      "transfer": "换成公共财产主题，能区分根本规范与场馆具体管理安排，指出二者联系。",
+      "requires": [],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-02",
+      "section": "第一单元 依宪治国",
+      "name": "权力的边界",
+      "principle": "国家机关须在宪法和法律范围内活动。公众支持某个目标，不等于相关机关自然拥有任何手段的权限。",
+      "prerequisite": "认识宪法的地位",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "在模拟听证中追踪港口新管理措施的依据、负责机关和监督途径，缺少依据的环节退回说明。",
+      "feedback": "只收集支持票，权限来源仍空白，执行部门相互推诿。",
+      "transfer": "换到码头公共资源管理，能将目标是否受欢迎与权力有无依据分别说明。",
+      "requires": [
+        "CI2-01"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-03",
+      "section": "第二单元 权利与义务相统一",
+      "name": "受教育的双重属性",
+      "principle": "受教育既是我国公民的权利也是义务，保障学习机会和履行学习义务应同时考虑。",
+      "prerequisite": "基本权利与义务",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "协调海岛校船、修船见习与学习时间，既为远岛学生保留座位，也让他们能按时参加学习。",
+      "feedback": "仅开放报名却不安排回程，远岛学生领了名额仍难持续到课。",
+      "transfer": "大雾改变航班后，调整出行或学习安排，让先前被遗漏的岛屿重新接入。",
+      "requires": [
+        "CI2-01"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-04",
+      "section": "第二单元 依法行使权利",
+      "name": "表达与他人的权利",
+      "principle": "公民依法行使权利时应尊重他人的合法权益。反映公共问题可以针对事实，避免发布无关私人信息。",
+      "prerequisite": "分清事实与个人信息",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "把故障码头的影像剪成意见稿，保留发生位置和设备编号，遮去路人住址和无关个人信息。",
+      "feedback": "不加处理地发布，围观者去打扰路人；遮掉所有位置后维修队又找不到设备。",
+      "transfer": "换到失物公告，能用物品特征和公共联络点促成认领，同时保护失主信息。",
+      "requires": [
+        "CI1-03",
+        "CI2-01"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-05",
+      "section": "第三单元 人民代表大会制度",
+      "name": "人民行使国家权力的制度",
+      "principle": "人民代表大会制度是我国的根本政治制度。人民通过人民代表大会行使国家权力，人大代表联系群众、反映意见。",
+      "prerequisite": "辨别意见和决定",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "跟随一份校船改进建议走过调研、代表联系群众和意见反馈，分别记录居民愿望与后续处理结果。",
+      "feedback": "把代表听到的每条愿望直接画成已生效决定，港口拨款记录却没有相应变化。",
+      "transfer": "换到修桥建议，能区分表达诉求、代表履职与有关机关依法作出决定。",
+      "requires": [
+        "CI2-02"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-06",
+      "section": "第三单元 基层群众自治制度",
+      "name": "社区协商与自治",
+      "principle": "居民委员会、村民委员会是基层群众性自治组织，不是一级政府；居民可依法参与社区公共事务。",
+      "prerequisite": "协商和公共事务",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "和居民讨论共享晒场的轮换、清扫与维护，记录异议，协商试行期限并邀请使用者回访。",
+      "feedback": "把邻里约定当作能对外发行政命令的依据，跨社区事务没有相应部门处理。",
+      "transfer": "遇到两个村共用渡口，能分开处理各自自治事项和需进一步协调的公共事务。",
+      "requires": [
+        "CI1-04"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-07",
+      "section": "第三单元 社会主义市场经济体制",
+      "name": "市场调节和公共服务",
+      "principle": "市场可通过价格、供求等信号引导资源配置；公共需求不都能靠交易满足，还需要发挥政府作用。",
+      "prerequisite": "供求及共同需求",
+      "difficulty": 3,
+      "mode": "经营",
+      "action": "同时运行自由交易修船铺与公共航标预算，观察配件缺货如何影响价格、免费航标怎样惠及不同船队。",
+      "feedback": "所有资源跟随最高出价后，热门泊位灯火通明，偏远公共航线却长期缺少维护。",
+      "transfer": "换成岛际邮运，用交易和公共支持的不同组合改善覆盖，展示成本与受益者变化。",
+      "requires": [
+        "CI1-07"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-08",
+      "section": "第四单元 国家权力机关",
+      "name": "人大与政府的分工",
+      "principle": "地方各级人大是地方国家权力机关，地方各级政府是地方国家行政机关；决定、监督与行政执行有区别。",
+      "prerequisite": "人民代表大会制度",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "在港史馆重建预算流程沙盘，将本级人大审查批准预算、政府组织执行和接受监督分成连续场景。",
+      "feedback": "把预算批准等同于码头已开工，工程时间轴缺失具体执行阶段。",
+      "transfer": "换到公共图书馆预算，能为批准和落实分别追踪对应机关与结果。",
+      "requires": [
+        "CI2-05"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-09",
+      "section": "第四单元 国家行政机关",
+      "name": "行政履职与公共服务",
+      "principle": "行政机关依法履行管理和服务职责；判断部门分工要看事项和职权，不能只看机构名称。",
+      "prerequisite": "公共服务与权限",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "查阅岛上公开的模拟职责图，分流路灯报修、共享工坊排班与设施改造建议，追踪接收和转办。",
+      "feedback": "把工坊自己的排班全部发给行政部门，真正需要处理的维修单反而被延后。",
+      "transfer": "新增跨部门事项，能先按职责拆分，再记录由谁协调，避免重复派单。",
+      "requires": [
+        "CI2-06",
+        "CI2-08"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-10",
+      "section": "第四单元 国家司法机关",
+      "name": "审判与法律监督",
+      "principle": "人民法院是国家的审判机关，人民检察院是国家的法律监督机关，二者职能不同。",
+      "prerequisite": "区分法律活动中的角色",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "修复法治馆双线纪录片，按材料中的署名和职能区分法院作出裁判与检察机关开展法律监督的片段。",
+      "feedback": "把监督材料剪成判决宣布，画面署名与角色职能对不上。",
+      "transfer": "换一批虚构卷宗，能分别追溯裁判与监督行为，不把监督意见当作裁判结果。",
+      "requires": [
+        "CI2-02"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-11",
+      "section": "第五单元 全面依法治国的基本要求",
+      "name": "法治各环节的配合",
+      "principle": "科学立法、严格执法、公正司法和全民守法相互联系，单写出一条规则并不等于它已得到执行。",
+      "prerequisite": "辨别机关与行为",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "在航道治理模拟展切换规则制定、执行、争议解决和日常遵守四个视角，定位拥堵反复出现的环节。",
+      "feedback": "反复添写同类条款，实际仍无清晰标志，使用者继续误入。",
+      "transfer": "换到噪声治理，尝试改善不同环节，用执行记录与行为变化说明措施起了什么作用。",
+      "requires": [
+        "CI2-09",
+        "CI2-10"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "CI2-12",
+      "section": "第五单元 法治与德治相得益彰",
+      "name": "区分法律义务和自愿互助",
+      "principle": "法律与道德都能规范行为，二者既有联系又有差异；值得鼓励的善举不一定是法定义务。",
+      "prerequisite": "义务、承诺和倡议",
+      "difficulty": 3,
+      "mode": "经营",
+      "action": "为公共码头并行设计爱护公共财产的提示和自愿带路计划，让居民了解边界并自主报名。",
+      "feedback": "把不参加自愿活动写成违规，原本愿意偶尔帮忙的过客退出了计划。",
+      "transfer": "换成图书船，能把应履行的义务和自愿服务分开说明，支持不同参与程度。",
+      "requires": [
+        "CI1-02",
+        "CI2-04"
+      ],
+      "book": "CI2"
+    },
+    {
+      "id": "HI1-01",
+      "section": "第一单元 第1课",
+      "name": "鸦片战争与五口通商",
+      "principle": "1842年《南京条约》规定开放广州、厦门、福州、宁波、上海五处为通商口岸，并割香港岛给英国。",
+      "prerequisite": "沿海城市与年代",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "给海关旧地图叠上条约条款，复原五口通商后的航运范围",
+      "feedback": "把后期开埠城市也涂上，地图显示有航线早于开埠依据",
+      "transfer": "将一张无日期的多口岸图与条约比照，标出仍需后期资料解释的港口",
+      "requires": [],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-02",
+      "section": "第一单元 第2课",
+      "name": "侵略的进一步扩大",
+      "principle": "第二次鸦片战争期间，1858年《天津条约》、1860年《北京条约》进一步损害中国主权，并扩大通商范围。",
+      "prerequisite": "条约与通商口岸",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "分层复原口岸扩展图，把天津开埠的依据接到相应条约图层",
+      "feedback": "把条约签署地点直接当开放地点，天津图标比条文依据提前出现",
+      "transfer": "换一份口岸资料，以具体条款限制地图能说明的范围",
+      "requires": [
+        "HI1-01"
+      ],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-03",
+      "section": "第一单元 第3课",
+      "name": "纲领与实施",
+      "principle": "太平天国提出《天朝田亩制度》，其中的平均分配土地设想并未在实践中普遍实行。",
+      "prerequisite": "政策文本与执行记录",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "为乡村档案馆分别修复土地理想图与现实记录，把无记录地块留白",
+      "feedback": "直接把纲领涂成实际地契，图上出现没有持有记录的田块",
+      "transfer": "遇到新改革章程，另找执行凭证再绘实际成效图",
+      "requires": [],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-04",
+      "section": "第二单元 第4课",
+      "name": "洋务运动的路径",
+      "principle": "洋务派以自强、求富为目标，引进西方技术，兴办近代军事工业、民用企业和新式学堂。",
+      "prerequisite": "近代工业与人才",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "依据船政档案将造船、机器修造、翻译与学堂连成学习路线",
+      "feedback": "只陈列进口机器，展厅无法追溯本地技术人员如何参与",
+      "transfer": "改展轮船招商资料，从企业用途与人才来源解释其特点",
+      "requires": [],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-05",
+      "section": "第二单元 第5、6课",
+      "name": "民族危机与变法诉求",
+      "principle": "1895年《马关条约》签订后民族危机加深，维新人士推动制度变革，1898年戊戌变法展开。",
+      "prerequisite": "条约与改革",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "把条约影响、报刊议论、上书和诏令接成有出处的事件网",
+      "feedback": "只按先后强连因果，连线处找不到当事人主张支撑",
+      "transfer": "遇另一组改革材料时区分外部压力、倡议和实际政令",
+      "requires": [
+        "HI1-03",
+        "HI1-04"
+      ],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-06",
+      "section": "第三单元 第8、9课",
+      "name": "革命组织与政权更替",
+      "principle": "1905年中国同盟会成立，1911年武昌起义后多省响应，1912年中华民国临时政府在南京成立。",
+      "prerequisite": "年代与政权",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "沿来信邮戳和发文机构复原东京、武昌、南京三地的消息接力",
+      "feedback": "将革命团体当作临时政府，文告的机构印记与地点错位",
+      "transfer": "收到一封晚到的信时分别标记事件发生与消息送达时间",
+      "requires": [],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-07",
+      "section": "第三单元 第9、10课",
+      "name": "帝制终结与此后局势",
+      "principle": "辛亥革命推翻清王朝统治，结束君主专制制度，但随后仍有复辟活动和军阀割据。",
+      "prerequisite": "政体与实际控制",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "把法令生效范围与各地报纸的局势报道分成两条时间轨",
+      "feedback": "把政体更替画成全国立刻安定，地方记录在同一时期出现矛盾",
+      "transfer": "用并列轨道还原另一时期制度规定与现实之间的差距",
+      "requires": [
+        "HI1-06"
+      ],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-08",
+      "section": "第四单元 第11课",
+      "name": "五四运动的扩展",
+      "principle": "1919年五四运动由北京学生首先发起，6月后运动中心转到上海，工人等群体广泛参加。",
+      "prerequisite": "时间和地点",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "从校刊、报刊和停工记录恢复消息传播图，给不同参与群体配音轨",
+      "feedback": "只保留学生记录，上海多条停工线索失去来源",
+      "transfer": "面对新城市记录能依据地点、日期、群体补足传播范围",
+      "requires": [],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-09",
+      "section": "第四单元 第12课",
+      "name": "中共一大的会址",
+      "principle": "1921年中共一大在上海开幕，后转移到浙江嘉兴南湖继续举行，标志着中国共产党成立。",
+      "prerequisite": "事件与地点",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "用会址照片和回忆材料复原移动展线，让两个地点各对应一段会议",
+      "feedback": "把两个会址当成两次大会，同一批代表的行程重复",
+      "transfer": "另一事件跨地举行时按阶段合并线索，同时保留各来源日期",
+      "requires": [],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-10",
+      "section": "第五单元 第13、14课",
+      "name": "革命道路的探索",
+      "principle": "第一次国共合作推动北伐，1927年大革命失败后，中国共产党探索建立农村革命根据地的道路。",
+      "prerequisite": "时代背景与行动目标",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "用北伐行程和井冈山地方记录制作两幅可切换的革命形势图",
+      "feedback": "把不同时期的地标连成同一次行军，行军单位与任务冲突",
+      "transfer": "新一批地点记录到馆时，按年代、组织和任务判断可合并的图层",
+      "requires": [],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-11",
+      "section": "第五单元 第15课",
+      "name": "长征的多条路线",
+      "principle": "中央红军1934年开始长征，1935年遵义会议在长征途中召开，1936年红军三大主力会师。",
+      "prerequisite": "行军路线与年月",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "分头核验不同队伍的行军记录，将会合点与会议地点叠到同一图上",
+      "feedback": "让所有队伍同日出发走同一路，部分沿途记录与日期对不上",
+      "transfer": "新馆藏只标部队和河流时保留多种可能地点，待补证再定位",
+      "requires": [
+        "HI1-10"
+      ],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-12",
+      "section": "第六单元 第16、17课",
+      "name": "局部抗战与全民族抗战",
+      "principle": "1931年九一八事变是中国人民抗日战争的起点，1937年七七事变后全民族抗战开始。",
+      "prerequisite": "时期和阶段",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "给1931年至1945年的口述史设置两层时间轴，交错播放早期与后期记录",
+      "feedback": "时间轴只从1937年起，早期东北抗战记录无法安放",
+      "transfer": "把一份1935年的抗战记录纳入总展，同时保留阶段边界",
+      "requires": [],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-13",
+      "section": "第六单元 第18、19课",
+      "name": "不同战场的联系",
+      "principle": "全民族抗战时期，正面战场和敌后战场相互配合；单一地点的见闻不足以概括整个战争。",
+      "prerequisite": "资料覆盖范围",
+      "difficulty": 3,
+      "mode": "协作",
+      "action": "将台儿庄战役与百团大战等各自的史料定位，在不同时间切片呈现两个战场",
+      "feedback": "把异地、异年的战事揉成同一战役，地域与参战记录冲突",
+      "transfer": "为新征集的民众支援记录确定可说明的地区，避免把个案外推全国",
+      "requires": [
+        "HI1-12"
+      ],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-14",
+      "section": "第七单元 第20、21课",
+      "name": "战局变化与民众支援",
+      "principle": "辽沈、淮海、平津三大战役发生于1948至1949年，民众支援为前线提供了重要物资与运输保障。",
+      "prerequisite": "地图、时间与物流",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "依据运输凭证和路线记录复原淮海战役后勤展图，追踪物资来自哪些地区",
+      "feedback": "把征集计划直接算作送达量，收据与总数不符",
+      "transfer": "复原另一批支前资料时分别展示筹集、运输和实际交接数量",
+      "requires": [
+        "GE1-13"
+      ],
+      "book": "HI1"
+    },
+    {
+      "id": "HI1-15",
+      "section": "第七单元 第22课",
+      "name": "历史遗存与证据互证",
+      "principle": "实物、照片、档案和口述资料形成时间与视角各异，结论应与证据能支持的范围相符。",
+      "prerequisite": "时间和来源",
+      "difficulty": 3,
+      "mode": "探索",
+      "action": "在海湾旧址展中叠合旧照、修缮记录与现景，把后补建筑单独标出",
+      "feedback": "把今天的外观全部投回当年，同角度照片出现明显错层",
+      "transfer": "新旧照片角度改变后，利用固定地标配准并标出推测部分",
+      "requires": [
+        "HI1-09"
+      ],
+      "book": "HI1"
+    },
+    {
+      "id": "HI2-01",
+      "section": "第一单元 第1课",
+      "name": "筹备、成立与见证",
+      "principle": "1949年9月中国人民政治协商会议第一届全体会议举行；10月1日举行开国大典，宣告中华人民共和国成立。",
+      "prerequisite": "会议与典礼",
+      "difficulty": 1,
+      "mode": "推演",
+      "action": "把会议文件、典礼影像和各地收听记录接成三条同步广播轨",
+      "feedback": "将各地听到消息的时刻当作成立时刻，回放出现多个不同起点",
+      "transfer": "重建新庆典档案时分离筹备、举行和后续纪念三类材料",
+      "requires": [],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-02",
+      "section": "第一单元 第2、3课",
+      "name": "土地制度的阶段变化",
+      "principle": "新中国成立初期土地改革使广大农民获得土地；随后农业社会主义改造通过合作化等形式推进，二者是不同阶段。",
+      "prerequisite": "土地权属与经营",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "沿村庄账册的时间轴切换土地证和合作社记录，恢复不同阶段的田块图",
+      "feedback": "把不同年份叠成同一时点，同一地块同时出现互相矛盾的权属解释",
+      "transfer": "换一村的入社记录，按实际年份呈现各地进程差异",
+      "requires": [
+        "HI1-03"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-03",
+      "section": "第一单元 第3课",
+      "name": "第一个五年计划",
+      "principle": "我国第一个五年计划实施于1953至1957年，集中力量发展重工业，交通建设等也取得进展。",
+      "prerequisite": "工业部门与交通",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "在工业博物馆复原钢铁、机械和运输网络，沿建成记录逐年开放展区",
+      "feedback": "按计划公布日一次点亮全部设施，当年投产记录支撑不了展示",
+      "transfer": "新增一条铁路史料时分别标注开工和通车节点",
+      "requires": [
+        "GE1-12"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-04",
+      "section": "第一单元 第4课",
+      "name": "和平共处五项原则",
+      "principle": "1953年周恩来在接见印度代表团时首次提出和平共处五项原则，此后这一原则在国际交往中得到广泛运用。",
+      "prerequisite": "外交会谈与联合声明",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "在外交文献展寻找首次提出、双方倡导和后续引用的不同记录",
+      "feedback": "把后来的联合声明当最初出处，时间轴上的早期资料失去位置",
+      "transfer": "面对另一组声明，分清提出、共同确认和后续引用日期",
+      "requires": [],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-05",
+      "section": "第二单元 第5、6课",
+      "name": "曲折中的建设成就",
+      "principle": "社会主义建设探索时期既有挫折，也有大庆油田建设等成就；单个典型事例不足以替代总体趋势。",
+      "prerequisite": "时间范围与样本",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "将油田建设者的工作记录与同年代多行业统计并列，恢复一座时间展厅",
+      "feedback": "用一地增长替换全国曲线，其他行业资料与画面冲突",
+      "transfer": "新收到工厂口述史时保留个体经历与总体资料两种尺度",
+      "requires": [
+        "HI1-15"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-06",
+      "section": "第二单元 第7课",
+      "name": "联合国席位的恢复",
+      "principle": "1971年联合国大会第2758号决议恢复中华人民共和国在联合国的一切权利，并非中国首次加入联合国。",
+      "prerequisite": "国际组织与代表权",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "比照联合国创始会员资料和1971年决议，为国际会议展复原代表席变化",
+      "feedback": "把1971年误作中国首入联合国，1945年会员记录从时间轴消失",
+      "transfer": "整理另一组织档案时区分加入、代表更替和恢复权利",
+      "requires": [
+        "HI2-04"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-07",
+      "section": "第三单元 第8、9课",
+      "name": "农村改革中的经营权",
+      "principle": "1978年后农村改革逐步推开，家庭联产承包责任制以土地集体所有为前提，家庭承包经营。",
+      "prerequisite": "所有权与经营方式",
+      "difficulty": 2,
+      "mode": "经营",
+      "action": "按不同时期的村账重建地块归属、承包户和经营记录三个图层",
+      "feedback": "承包后把所有者改成个人，集体合同失去对应主体",
+      "transfer": "换一批承包户后只调整经营记录，保留与材料一致的权属层",
+      "requires": [
+        "HI2-02"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-08",
+      "section": "第三单元 第9、10课",
+      "name": "湛江与沿海开放",
+      "principle": "1980年深圳、珠海、汕头、厦门四个经济特区设立；1984年中国进一步开放湛江等14个沿海港口城市，两者类别不同。",
+      "prerequisite": "区位和政策年份",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "沿雷州半岛海岸修复港口年表，给湛江开放档案和早期特区资料分别铺航线图层",
+      "feedback": "把湛江标成1980年特区，首批名单与地图不相符",
+      "transfer": "加入广州和厦门档案后，按文件与年份重建两条开放轨迹",
+      "requires": [
+        "GE1-01"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-09",
+      "section": "第四单元 第12课",
+      "name": "改革目标与形成过程",
+      "principle": "1992年中共十四大明确提出建立社会主义市场经济体制的改革目标，目标提出与体制建设过程有别。",
+      "prerequisite": "政策与实施",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "把改革目标、后续举措和市场变化放入三个联动展窗，按年份推进",
+      "feedback": "把目标年份当成全部建成时间，后续改革材料在展线中无处安放",
+      "transfer": "面对新规划文件，另用后续资料核验实施进度",
+      "requires": [
+        "HI1-03"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-10",
+      "section": "第四单元 第13课",
+      "name": "香港和澳门回归",
+      "principle": "中国于1997年7月1日对香港恢复行使主权，于1999年12月20日对澳门恢复行使主权，分别设立特别行政区。",
+      "prerequisite": "珠江口地理位置",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "对照回归仪式影像和港澳地图，复原双城纪念邮路的时间与地点",
+      "feedback": "把两地仪式合成一天，两套纪念邮戳与影像地点矛盾",
+      "transfer": "辨别纪念发行年份与其纪念的事件年份，分别归入双城档案",
+      "requires": [
+        "GE2-09"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-11",
+      "section": "第五单元 第15课",
+      "name": "青藏铁路全线通车",
+      "principle": "青藏铁路于2006年全线通车，分段开通与全线贯通时间不同，新的运输通道加强了区域联系。",
+      "prerequisite": "线路与换乘",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "在历年交通图接续西宁、格尔木和拉萨，复原不同年份可以抵达的车站",
+      "feedback": "全线通车前就绘制直达拉萨的班次，旧路网在未通段断开",
+      "transfer": "换一条分期建设的线路，凭同期车票和线路图标明可达范围",
+      "requires": [
+        "GE2-13"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-12",
+      "section": "第五单元 第16课",
+      "name": "大型赛事与社会生活",
+      "principle": "2008年北京举办夏季奥运会和夏季残奥会，两项活动有各自的时间安排与参与记录。",
+      "prerequisite": "事件与多元视角",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "把志愿者日记、无障碍设施图和两套赛程叠成城市记忆路线",
+      "feedback": "把奥运会闭幕当作全部赛事结束，后续服务记录与场馆使用冲突",
+      "transfer": "换成另一届赛事资料后以实际赛程校准不同参与者路线",
+      "requires": [],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-13",
+      "section": "第六单元 第19课",
+      "name": "精准扶贫与分户资料",
+      "principle": "精准扶贫强调识别具体困难并采取有针对性的措施；平均收入变化不能替代各户实际情况。",
+      "prerequisite": "平均数与个体差异",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "用虚构匿名村档案复原道路、教育和就业项目覆盖变化，追踪仍缺服务的区域",
+      "feedback": "只展示村均收入，偏远小组的交通困难从图上消失",
+      "transfer": "新资料只提供乡镇总量时保留未核实地块并寻找分组资料",
+      "requires": [
+        "HI2-05",
+        "GE2-15"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-14",
+      "section": "第六单元 第21课",
+      "name": "共建一带一路",
+      "principle": "2013年中国提出共建丝绸之路经济带和21世纪海上丝绸之路倡议，合作涉及交通、贸易和人文交流等方面。",
+      "prerequisite": "国际合作与交通网",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "从不同年份的合作材料复原陆海联运展线，将提出倡议与项目建成分层",
+      "feedback": "把所有合作项目都标为2013年完工，通车记录与沿途站牌冲突",
+      "transfer": "换一条海上交流路线，区分倡议、签约与实际通航记录",
+      "requires": [
+        "HI2-09",
+        "GE1-13"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "HI2-15",
+      "section": "第七单元 第22、24课",
+      "name": "社会生活变迁的证据",
+      "principle": "2021年我国宣布全面建成小康社会；观察各地生活变化还要对照具体时期、地区和群体的多种资料。",
+      "prerequisite": "社会指标与访谈",
+      "difficulty": 3,
+      "mode": "探索",
+      "action": "用同一街口的不同时期影像、匿名口述和交通数据复原码头出行变化",
+      "feedback": "把一户购买汽车的年份当成全城普及时间，渡船客流仍与展览矛盾",
+      "transfer": "换到通信主题，按年代比照个人记忆与分地区普及数据并记录例外",
+      "requires": [
+        "HI2-13",
+        "HI1-15"
+      ],
+      "book": "HI2"
+    },
+    {
+      "id": "BI1-01",
+      "section": "第12章 微生物与人的生活",
+      "name": "微观世界的结构",
+      "principle": "细菌有细胞结构但无成形细胞核；酵母菌属于真菌，有成形细胞核；病毒没有细胞结构。",
+      "prerequisite": "细胞结构",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "给海湾博物馆复原三种放大模型，按内部结构调节透明剖面",
+      "feedback": "按模型大小归组，放大倍率一换，同类模型竟被拆散",
+      "transfer": "面对无比例尺的全新示意图，依据结构而非画面大小归档",
+      "requires": [],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-02",
+      "section": "第12章 微生物与人的生活",
+      "name": "分解作用",
+      "principle": "许多细菌和真菌能分解动植物遗体中的有机物，让其中的物质重回环境。",
+      "prerequisite": "有机物与无机物",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "跟随落叶中的元素标记，在林下动画里追踪它回到土壤和植物的路线",
+      "feedback": "把分解等同于消失，元素收支图上留下缺口",
+      "transfer": "在沙滩漂木模型中找出另一条物质回归路径",
+      "requires": [
+        "BI1-01"
+      ],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-03",
+      "section": "第13章 传染病及其预防",
+      "name": "传播链与预防",
+      "principle": "传染病流行涉及传染源、传播途径和易感人群；阻断传播途径是预防的一类措施。",
+      "prerequisite": "病原体与宿主",
+      "difficulty": 2,
+      "mode": "协作",
+      "action": "在虚拟公益展布置屏障，让预防措施截断图解中标明的传播路线",
+      "feedback": "把屏障放在无关路径，示意图上的原有连线仍然亮着",
+      "transfer": "面对不同路线的演示，按记录调整屏障位置并标出证据不足的部分",
+      "requires": [],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-04",
+      "section": "第13章 传染病及其预防",
+      "name": "免疫防线",
+      "principle": "皮肤和黏膜等提供非特异性防御，抗体与相应抗原的结合则有特异性。",
+      "prerequisite": "人体屏障",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "修复免疫展馆的互动投影，让通用屏障和特异性识别装置分工",
+      "feedback": "只装一种识别器，目标轮廓改变时装置不再结合",
+      "transfer": "在另一段免疫动画中分别找出阻挡与选择性识别的证据",
+      "requires": [
+        "BI1-03"
+      ],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-05",
+      "section": "第14章 健康的生活方式",
+      "name": "健康的多个维度",
+      "principle": "健康不仅涉及身体，也与心理和社会适应有关，单项体能成绩无法代表整体健康。",
+      "prerequisite": "情绪与协作",
+      "difficulty": 1,
+      "mode": "协作",
+      "action": "观察伙伴的自述，在远航中安排独处、结伴和轮值时间",
+      "feedback": "只按体力条排班，团队精力尚足却屡次错过沟通",
+      "transfer": "换成体力充沛但不适应新岗位的伙伴，根据其意愿调整分工",
+      "requires": [],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-06",
+      "section": "第14章 健康的生活方式",
+      "name": "群体风险与个体差异",
+      "principle": "生活方式与健康存在联系，但群体中较常出现的现象不等于每个人必有相同结果。",
+      "prerequisite": "比例与数据来源",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "为岛报制作虚构群体作息与状态的分布图，保留各组差异",
+      "feedback": "把均值当成每名船员的状态，个人回放与报道出现冲突",
+      "transfer": "新一季资料样本量变化后仍能按相同比例口径作图并呈现差异",
+      "requires": [],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-07",
+      "section": "第15章 生物的生殖和发育",
+      "name": "人的生长发育",
+      "principle": "青春期是人体生长发育的重要时期，生长加速的时间和幅度存在个体差异。",
+      "prerequisite": "年龄与生长曲线",
+      "difficulty": 1,
+      "mode": "经营",
+      "action": "用虚构成长记录给青年船员准备可调座椅和不同尺码的制服",
+      "feedback": "按统一年龄更换所有制服，一部分伙伴袖子过长或过短",
+      "transfer": "用另一组非同步曲线为下一季预留不同调节幅度",
+      "requires": [],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-08",
+      "section": "第15章 生物的生殖和发育",
+      "name": "昆虫的变态发育",
+      "principle": "蝴蝶等完全变态昆虫有蛹期，蝗虫等不完全变态昆虫没有蛹期。",
+      "prerequisite": "生活史",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "沿季节照片追踪同一只昆虫，拼回雨林摄影机遗漏的时期",
+      "feedback": "把蛹算成另一种动物，毛虫消失与蝴蝶出现的记录无法连接",
+      "transfer": "为蜻蜓与甲虫分别恢复各自的观察日历",
+      "requires": [],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-09",
+      "section": "第15章 生物的生殖和发育",
+      "name": "两栖动物的生活史",
+      "principle": "多数蛙类的幼体生活在水中，变态后身体结构和生活方式发生改变，成体仍需适宜的湿润环境。",
+      "prerequisite": "生物与栖息地",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "在虚拟池塘和林缘之间保留缓坡与遮阴通道，让不同发育阶段都有空间",
+      "feedback": "把岸边全砌成高直壁，幼蛙在水陆边缘来回打转",
+      "transfer": "换到季节性湿地后同时保留水域和相连的陆地隐蔽处",
+      "requires": [
+        "BI1-08"
+      ],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-10",
+      "section": "第15章 生物的生殖和发育",
+      "name": "有性与无性生殖",
+      "principle": "有性生殖涉及生殖细胞结合；草莓以匍匐茎长出新株是营养繁殖，属无性生殖。",
+      "prerequisite": "开花与结果",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "跟踪草莓地延时影像，给相连新株和实生苗分别绘制来源线",
+      "feedback": "把每一棵都追溯到种子，镜头中连续伸展的匍匐茎失去去向",
+      "transfer": "换成马铃薯发芽与种子萌发的记录后据来源重绘谱系",
+      "requires": [],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-11",
+      "section": "第16章 生物的遗传和变异",
+      "name": "遗传与变异并存",
+      "principle": "后代与亲代有相似性，也存在差异；性状表现可能同时受到遗传和环境影响。",
+      "prerequisite": "性状与环境",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "叠加虚构花岛的亲缘档案与光照记录，追查同来源植株株高差异",
+      "feedback": "只看株高推断亲缘，同一来源的记录被拆成几家",
+      "transfer": "换成叶色数据，保留环境信息并标明单靠外观无法确认的关系",
+      "requires": [
+        "BI1-10"
+      ],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-12",
+      "section": "第16章 生物的遗传和变异",
+      "name": "染色体、DNA与基因",
+      "principle": "在细胞核中，染色体主要由DNA和蛋白质构成；基因通常是具有遗传效应的DNA片段。",
+      "prerequisite": "细胞核与遗传物质",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "给遗传展台装一台可连续缩放的投影仪，沿染色体放大到不同基因位置",
+      "feedback": "把一个基因画成整条染色体，其他标记在放大时无处显示",
+      "transfer": "换到另一条染色体的示意图，复原不同层级之间的对应",
+      "requires": [
+        "BI1-01"
+      ],
+      "book": "BI1"
+    },
+    {
+      "id": "BI1-13",
+      "section": "第16章 生物的遗传和变异",
+      "name": "显隐性与概率",
+      "principle": "在一对等位基因、完全显性的简化模型中，杂合个体表现显性性状；显性不表示更常见或更优。",
+      "prerequisite": "概率与基因",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "用已有花色家系档案恢复可能的遗传标记，保留无法区分的多种组合",
+      "feedback": "把所有显性花直接标成纯合，档案中隐性后代失去合理来源",
+      "transfer": "在新的果色谱系中用后代资料缩小可能范围，不强求小样本符合固定比例",
+      "requires": [
+        "BI1-11",
+        "BI1-12"
+      ],
+      "book": "BI1"
+    },
+    {
+      "id": "BI2-01",
+      "section": "第17章 生命的发生和发展",
+      "name": "化石与相对年代",
+      "principle": "在未倒置且未受明显扰动的沉积地层中，下层通常较早形成；化石为研究生物演化提供证据。",
+      "prerequisite": "地层与沉积",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "沿海崖断面记录化石原位高度，重建不同时期的海岸景象",
+      "feedback": "按个体大小排年代，小型和大型化石在同层共存使展景冲突",
+      "transfer": "遇到翻转的岩层，标记需先确定层序而非直接按高度排列",
+      "requires": [],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-02",
+      "section": "第17章 生命的发生和发展",
+      "name": "自然选择",
+      "principle": "群体中原有的可遗传差异可能影响个体在特定环境的存活和繁殖，经过多代，性状比例可能改变。",
+      "prerequisite": "遗传与变异",
+      "difficulty": 3,
+      "mode": "推演",
+      "action": "重放两种滩色下虚构小蟹的多代观察记录，追踪不同壳色家系比例",
+      "feedback": "让每只蟹立刻变成沙色，个体标记与逐代记录无法吻合",
+      "transfer": "背景颜色反转后依据各家系留下后代的数量调整趋势预测",
+      "requires": [
+        "BI1-11"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-03",
+      "section": "第18章 生物的多样性",
+      "name": "分类的层级",
+      "principle": "分类依据包括形态结构等特征；一般而言，共同分类单位越小，亲缘关系越近。",
+      "prerequisite": "共性与差异",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "用博物馆的分类记录和骨骼特征重建动物展厅的分支导航",
+      "feedback": "只按都会游泳把海豚和鱼放在同一近缘分支，呼吸等结构证据冲突",
+      "transfer": "改编飞行动物展，依据更多结构证据区分蝙蝠与鸟类",
+      "requires": [],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-04",
+      "section": "第18章 生物的多样性",
+      "name": "植物类群的区别",
+      "principle": "蕨类以孢子繁殖，种子植物产生种子；被子植物的种子外有果皮包被。",
+      "prerequisite": "种子与果实",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "用植物图鉴追拍蕨叶背面、松球和果实，给失散图版补上对应细节",
+      "feedback": "把松球当成被子植物果实，剖面找不到包裹种子的果皮",
+      "transfer": "给一组无花期照片补找繁殖结构，证据不足的样本暂不归类",
+      "requires": [
+        "BI2-03"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-05",
+      "section": "第18章 生物的多样性",
+      "name": "生物多样性的层次",
+      "principle": "生物多样性包括遗传、物种和生态系统等层次；个体总数增加不一定意味着多样性增加。",
+      "prerequisite": "物种与性状",
+      "difficulty": 2,
+      "mode": "探索",
+      "action": "航拍潮滩、林地和草甸，分别记录生境类型、物种及已知品系",
+      "feedback": "把成千只同种鸟都当作不同物种，计数器暴涨但图鉴只亮一格",
+      "transfer": "面对同种不同品系的果园与多物种混交林，分别呈现两类差异",
+      "requires": [
+        "BI2-03",
+        "BI1-11"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-06",
+      "section": "第19章 动植物资源保护",
+      "name": "保护原有栖息地",
+      "principle": "就地保护重在保存生物及其原有生境；迁地保护是补充，不能替代原有生态关系。",
+      "prerequisite": "栖息地与生活史",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "在候鸟停歇地规划远观台和静区，保留涨潮时的栖息点与退潮时的觅食地",
+      "feedback": "仅保留一片林地，退潮后依赖泥滩觅食的鸟群绕行",
+      "transfer": "另一种鸟偏好浅水草甸时按其活动记录重画保护边界",
+      "requires": [
+        "BI2-05"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-07",
+      "section": "第19章 动植物资源保护",
+      "name": "生境连通性",
+      "principle": "相互连通的适生斑块有利于部分野生动物移动和种群交流；廊道要符合目标动物的需求。",
+      "prerequisite": "种群与分布",
+      "difficulty": 2,
+      "mode": "建造",
+      "action": "依据伙伴的足迹把潮沟两侧林斑接起来，保留安静通道",
+      "feedback": "只把地图上的距离缩短，兽道却穿过灯火通明的夜市",
+      "transfer": "更换成依赖林冠的动物后，依据活动高度重新设计连接",
+      "requires": [
+        "BI2-06"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-08",
+      "section": "第20章 生态系统及其稳定性",
+      "name": "生物与非生物环境",
+      "principle": "生态系统包括一定区域内的生物及其非生物环境，光、水、温度等会影响生物分布。",
+      "prerequisite": "生物与环境",
+      "difficulty": 1,
+      "mode": "探索",
+      "action": "在虚拟潮池沿高低水位记录盐度、光照和生物出现位置",
+      "feedback": "只标生物却忽略潮位，退潮和涨潮的分布照片无法对齐",
+      "transfer": "在林下换用湿度和光照图层，比较不同位置的植被分布",
+      "requires": [],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-09",
+      "section": "第20章 生态系统及其稳定性",
+      "name": "食物网中的箭头",
+      "principle": "捕食食物链的箭头从被取食者指向取食者，表示物质和能量传递的方向；多条链可交织成网。",
+      "prerequisite": "生产者与消费者",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "根据潮池摄像记录接通藻类、小型甲壳动物、小鱼和水鸟之间的能量灯带",
+      "feedback": "把箭头当追击方向，灯带从水鸟逆流，藻类的能量送不到小鱼",
+      "transfer": "更换一种食物来源后，沿多条链找出仍能获得能量的消费者",
+      "requires": [
+        "BI2-08"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-10",
+      "section": "第20章 生态系统及其稳定性",
+      "name": "物质循环与能量流动",
+      "principle": "物质可在生物与环境间循环；能量沿食物链传递并逐级减少，部分以热的形式散失。",
+      "prerequisite": "食物链与分解",
+      "difficulty": 3,
+      "mode": "建造",
+      "action": "为生态展分别接入物质环轨和单向能量灯，让太阳持续供能",
+      "feedback": "把散失的热全部接回草叶，遮住光源后装置仍永动，与能量账目冲突",
+      "transfer": "在草地系统中追踪同一碳元素和同一份能量的不同去向",
+      "requires": [
+        "BI2-09",
+        "BI1-02"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-11",
+      "section": "第20章 生态系统及其稳定性",
+      "name": "自我调节有上限",
+      "principle": "生态系统能在一定范围内维持相对稳定；持续或过强的干扰可能超出调节能力。",
+      "prerequisite": "食物网与环境变化",
+      "difficulty": 3,
+      "mode": "经营",
+      "action": "在虚拟鱼港比较轮休、限量和持续捕捞的多年曲线，让鱼群有恢复空间",
+      "feedback": "见到短期反弹就恢复高强度捕捞，下一季低谷更深",
+      "transfer": "换到受扰的草地，用跨季植被和动物趋势重新确定休养时间",
+      "requires": [
+        "BI2-09",
+        "GE1-09"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-12",
+      "section": "第21章 人与环境",
+      "name": "污染的跨区影响",
+      "principle": "地表径流可把陆地上的部分污染物带入水域，环境治理需考虑源头和上下游联系。",
+      "prerequisite": "径流与河网",
+      "difficulty": 2,
+      "mode": "推演",
+      "action": "叠加雨后水色记录、上游排水图和对照支流，追溯反复浑浊的海湾",
+      "feedback": "只在海面打捞，下次降雨又从同一支流冲来漂浮物",
+      "transfer": "在新河网用上下游成对记录区分本地与外来负荷",
+      "requires": [
+        "GE1-04",
+        "BI2-08"
+      ],
+      "book": "BI2"
+    },
+    {
+      "id": "BI2-13",
+      "section": "第21章 人与环境",
+      "name": "生物圈与共同保护",
+      "principle": "水流和动物迁徙等过程能跨越行政边界，单个区域的保护成效可能受邻区影响。",
+      "prerequisite": "栖息地与迁徙",
+      "difficulty": 3,
+      "mode": "协作",
+      "action": "让三座岛错开海岸维护期，给途经的水鸟留下连续停歇站",
+      "feedback": "各岛都在同一周施工，单岛年度静区达标却出现迁徙断点",
+      "transfer": "更换迁徙时间与路线后，重新协商共享的宁静窗口",
+      "requires": [
+        "BI2-06",
+        "BI2-11"
+      ],
+      "book": "BI2"
+    }
+  ],
+  "routes": [
+    {
+      "id": "R01",
+      "state": "四站可玩",
+      "name": "借光送信",
+      "goal": "让失去火种的白沙灯塔收到四封光信。",
+      "loop": "转镜绕礁、照亮雾团、双镜接力；可先取邮票。",
+      "transfer": "入射方向改变后，撤去反射线预览，再换两个海湾。",
+      "points": [
+        "PH1-11",
+        "PH1-10"
+      ]
+    },
+    {
+      "id": "R02",
+      "state": "设计提案",
+      "name": "断讯前的六秒",
+      "goal": "让三支船队只改动受影响的航线。",
+      "loop": "追溯三段同源转述与一份现场记录，剪出广播导语。时间只够播一小段，船队按听到的内容改道。",
+      "transfer": "改播解除封港的消息，给不同接收者重排首句。",
+      "points": [
+        "CN1-01",
+        "CN1-02",
+        "CI1-03"
+      ]
+    },
+    {
+      "id": "R03",
+      "state": "设计提案",
+      "name": "两座蓝码头",
+      "goal": "接回第一次来港的双语合唱团。",
+      "loop": "问清同名码头的方位，再用英文约定信号与行动；潮灯亮起时，观察两船是否同泊。",
+      "transfer": "灯坏了，改约听见汽笛时会合，再让另一位船长复述。",
+      "points": [
+        "EN1-11",
+        "EN1-12",
+        "CN1-06"
+      ]
+    },
+    {
+      "id": "R04",
+      "state": "设计提案",
+      "name": "露出水面的信箱",
+      "goal": "只靠一次靠岸补给，把机械鳐送到退潮线外。",
+      "loop": "在岸线另一侧拖动像点，规划一次靠岸的折线；机械鳐按实际里程消耗储能。",
+      "transfer": "把岸线倾斜，限制可靠岸区段，观察什么时候应改在端点停靠。",
+      "points": [
+        "MA1-08",
+        "MA1-07",
+        "PH1-12"
+      ]
+    },
+    {
+      "id": "R05",
+      "state": "设计提案",
+      "name": "消失的蛙鸣",
+      "goal": "把雨季录音站送回被路堤分成两半的湿地。",
+      "loop": "叠放不同生命阶段的观察记录，安排水域、陆岸和通行廊道；季节推进后看哪些路径中断。",
+      "transfer": "换到需要其他栖息条件的动物，按生活史重新布设观察点。",
+      "points": [
+        "BI1-09",
+        "BI2-07",
+        "GE1-15"
+      ]
+    },
+    {
+      "id": "R06",
+      "state": "设计提案",
+      "name": "红林里的空餐桌",
+      "goal": "为落脚的候鸟留下吃的，也让渔船有事可做。",
+      "loop": "沿食物网找缺口，在模拟季节里改运货物、留出休养区；下一季观察幼鱼、鸟群与渔户收入。",
+      "transfer": "换一处主要受岸线破坏影响的海湾，只休渔不再解决全部问题。",
+      "points": [
+        "BI2-09",
+        "BI2-11",
+        "GE1-09"
+      ]
+    },
+    {
+      "id": "R07",
+      "state": "设计提案",
+      "name": "船坞里的铁钳",
+      "goal": "与废铁守卫争夺落海的旧邮筒。",
+      "loop": "读取下一回合拖拽方向，调配两艘拖船和浮筒，把邮筒导入回收网而不是撞向礁岸。",
+      "transfer": "水流改向，货物质量改变；先处理浮沉，再反向抵消拖力。",
+      "points": [
+        "PH2-07",
+        "PH2-12",
+        "MA2-14"
+      ]
+    },
+    {
+      "id": "R08",
+      "state": "设计提案",
+      "name": "一直等船的人",
+      "goal": "让同一艘水上书船照顾远村和拥挤的中心港。",
+      "loop": "叠看人口、距离和候船时长，协商增加停靠点或轮换航班；看中位数和最长等待一起怎样变。",
+      "transfer": "一座渡口临时关闭，接入新需求，公开方案影响并再协商。",
+      "points": [
+        "CI1-07",
+        "GE1-02",
+        "MA2-17",
+        "CI2-06"
+      ]
+    },
+    {
+      "id": "R09",
+      "state": "设计提案",
+      "name": "错封的旧港相册",
+      "goal": "从被打乱年代的档案里修复港口记忆。",
+      "loop": "辨别回忆、同期记录和后配图，分开展示近代通商口岸、现代港口建设与1984年沿海开放，保留疑点。",
+      "transfer": "换一份时间冲突的口述史，标明能证明什么、尚缺什么。",
+      "points": [
+        "HI2-08",
+        "HI1-01",
+        "HI1-15",
+        "CN2-04"
+      ]
+    },
+    {
+      "id": "R10",
+      "state": "设计提案",
+      "name": "漂来的另一座城",
+      "goal": "为内陆伙伴修通一条低损耗的展品专线。",
+      "loop": "按不同货量比较固定转运成本和每公里成本，接驳铁路与水路，让两地各取所需。",
+      "transfer": "临时换站导致固定成本变动，小批量和大批量分开改线。",
+      "points": [
+        "MA2-15",
+        "GE1-13",
+        "GE2-09"
+      ]
+    },
+    {
+      "id": "R11",
+      "state": "设计提案",
+      "name": "风暴夜的两只钟",
+      "goal": "找出港钟和巡航记录差了哪一段。",
+      "loop": "把英文巡航记录中的持续动作和事件点叠到航迹上，按先后复原当晚顺序，修正两只钟的偏差。",
+      "transfer": "更换证人视角，分清同步与先后，为另一支队伍重新剪辑。",
+      "points": [
+        "EN2-06",
+        "EN2-07",
+        "CN2-01"
+      ]
+    },
+    {
+      "id": "R12",
+      "state": "设计提案",
+      "name": "寄给明天的港口",
+      "goal": "让居民共同决定旧邮局腾出的空间怎么用。",
+      "loop": "把居民自主提案做成可试运行的码头模型，向不同听众展示代价，允许修订与保留异议。",
+      "transfer": "需求冲突加剧时，换位说明被忽略的成本并提出可逆安排。",
+      "points": [
+        "CI2-06",
+        "CN2-07",
+        "EN2-12"
+      ]
+    }
+  ]
+}
