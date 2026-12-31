@@ -2,15 +2,38 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import csv
+import re
 import shutil
 import subprocess
 import sys
+from urllib.parse import unquote, urlsplit
 
 root = Path(__file__).resolve().parents[1]
 outputs = (
     "潮汐邮局.html", "知识图鉴.html", "knowledge/library.json",
     "knowledge/知识点.csv", "knowledge/学年覆盖审计.csv", "docs/学年蓝图.md",
 )
+
+
+def check_design():
+    """Keep the M0 review packet navigable; external sources need human review."""
+    m0 = root / "docs/m0"
+    pages = [root / "README.md", root / "docs/游戏设计.md", *sorted(m0.glob("*.md"))]
+    for page in pages:
+        for href in re.findall(r"\]\(([^)\s]+)\)", page.read_text(encoding="utf-8")):
+            url = urlsplit(href)
+            if url.scheme or url.netloc or not url.path:
+                continue
+            target = (page.parent / unquote(url.path)).resolve()
+            if not target.is_relative_to(root) or not target.exists():
+                raise SystemExit(f"失效的仓库链接：{page.name} → {href}")
+    board = (m0 / "05-board.html").read_text(encoding="utf-8")
+    scripts = re.findall(r"<script>(.*?)</script>", board, flags=re.DOTALL)
+    if len(scripts) != 1:
+        raise SystemExit("美术对照板应包含一个独立的内联脚本")
+    subprocess.run(["node", "--check", "-"], input=scripts[0].encode("utf-8"), check=True)
+    for script in ("audit_m0", "test_slice"):
+        subprocess.run([sys.executable, f"tools/{script}.py"], cwd=root, check=True)
 
 
 def verify():
@@ -41,7 +64,8 @@ def verify():
     for path in sorted((root / "game").glob("*.js")):
         subprocess.run(["node", "--check", str(path)], check=True)
     subprocess.run(["node", "tests/test-optics.cjs"], cwd=root, check=True)
-    print("PASS: generated files, empty playtest template, JavaScript and optics")
+    check_design()
+    print("PASS: generated files, empty playtest template, JS, optics and M0 checks")
 
 
 if __name__ == "__main__":
