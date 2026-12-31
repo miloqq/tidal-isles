@@ -8,9 +8,11 @@
 
 ## 项目管理
 
-以 [游戏设计第 7 节](docs/游戏设计.md) 为阶段目标，GitHub Milestones 管理验收范围，Issues 跟踪具体任务与缺陷，Pull Requests 关联任务、测试和学科复核结果。下一阶段是两周港区试点。请从 `main` 建短分支，每个 PR 聚焦一个改动。
+当前为 [M0 · 产品与技术架构定型](https://github.com/miloqq/tidal-isles/milestone/2)，8 项首轮材料待评审。[游戏设计第 7 节](docs/游戏设计.md#milestone-zero)统一记录目标、依赖和验收。[M1 港区试点](https://github.com/miloqq/tidal-isles/issues/1)保留，尚未开工。后续请从已合入前置工作的 `main` 建短分支，每个 PR 聚焦一个改动。
 
-提交前运行 `python3 tools/check.py`（Python 3.10+、Node 18+）。检查在临时目录重建并对照六份产物，再核对试玩模板和光路测试。改动交互时另做浏览器回归。
+先看 [15 分钟首局《消失的北栈桥》](docs/m0/03-gdd.md) · [两套美术对照板](docs/m0/05-board.html)（下载后浏览器打开）· [16 项先修与缺口](docs/m0/06-coverage.md) · [怎样判断真的学会](docs/m0/07-learning.md)。首局是设计稿，美术板是风格对照，实际可玩的仍是上方四站光学样机。
+
+提交前运行 `python3 tools/check.py`（Python 3.10+、Node 18+）。检查在临时目录重建并对照六份产物，再核对试玩模板、光路、M0 文档链接、八科审计与广播规则。改动交互时另做浏览器回归。详见[工程规范](docs/m0/08-engineering.md)。
 
 **公开资料边界：** 试玩记录 CSV 仅作空白模板，填写前请复制到仓库外。仓库、Issue 和 PR 中均勿上传学生记录、可识别截图、凭据、教材全文或未取得发布许可的素材。
 

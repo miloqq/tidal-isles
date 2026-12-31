@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮汐群岛 · 北栈桥美术试色</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163f46;background:#f7f3e7;font:16px/1.6 system-ui,"PingFang SC","Microsoft Yahei",sans-serif}
+main{width:min(94%,1030px);margin:clamp(16px,4vh,44px) auto}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:20px}
+small{font:700 12px/1.6 ui-monospace,monospace;letter-spacing:.13em;color:#3d6564}
+h1{font:800 clamp(26px,4vw,40px)/1.2 system-ui;margin:6px 0}
+nav,.row{gap:6px}button{font:700 15px system-ui;cursor:pointer;background:transparent;color:inherit;padding:0 15px;min-height:44px;border-radius:22px;border:1px solid #75908d}
+button[aria-pressed=true]{color:white;background:#154c50;border-color:#154c50}
+button:focus-visible{outline:3px solid #be4626;outline-offset:3px}
+figure{margin:0;border:1px solid #b6c8bc;background:#fffdf4;padding:clamp(6px,1vw,12px);border-radius:14px;box-shadow:0 5px 0 #163f4613}
+canvas{display:block;width:100%;aspect-ratio:2;border-radius:6px}
+figcaption{padding:14px 6px 3px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+footer{padding:18px 4px;color:#496567;font-size:14px}
+i{border-radius:50%;width:22px;height:22px;display:inline-block;border:1px solid #11243826}
+@media(max-width:600px){body{font-size:14px}header{margin-bottom:13px}button{font-size:14px;padding:0 12px}figcaption{gap:7px}footer{gap:7px}}
+</style>
+<main>
+<header>
+<div><small>潮汐群岛　/　M0 · 05　　视觉试稿</small><h1>消失的北栈桥</h1></div>
+<nav aria-label="画面风格"><button id="a" aria-pressed="true">A　晴湾剪纸</button><button id="b" aria-pressed="false">B　暮色像素</button></nav>
+</header>
+<figure>
+<canvas id="scene" role="img" width="1920" height="960">邮船在左，镜面在中央，红顶灯塔在右岸。</canvas>
+<figcaption>
+<span id="caption" aria-live="polite"></span>
+<div class="row"><button id="lit" aria-pressed="true">点亮航标</button><button id="grey" aria-pressed="false">灰度检查</button></div>
+</figcaption>
+</figure>
+<footer><span id="note"></span><div class="row" id="swatches" aria-hidden="true"></div></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let night=false, lit=true, grey=false;
+function render(){
+  const scene=$("scene"), p=night
+    ? ["#252c59","#d67d87","#ffc093","#665380","#453d74","#36658a","#1b355c","#76ddd4","#111d39","#ff9767","#ffeac6","#ffe558"]
+    : ["#85d5d4","#fff0bb","#ffdb76","#99c9b9","#539693","#49bdba","#197985","#a5ecda","#123e50","#ef7045","#fff6d8","#ffe64c"];
+  const [sky,haze,sun,far,land,water,deep,foam,ink,red,cream,gold]=p;
+  const c=scene.getContext("2d"), scale=night?1/3:2;
+  scene.width=960*scale; scene.height=480*scale;
+  scene.style.imageRendering=night?"pixelated":"auto";
+  scene.style.filter=grey?"grayscale(1)":"none";
+  c.scale(scale,scale);c.lineJoin=night?"miter":"round";c.lineCap=night?"butt":"round";
+  function rect(x,y,w,h,col){c.fillStyle=col;c.fillRect(x,y,w,h)}
+  function oval(x,y,w,h,col){c.beginPath();c.ellipse(x,y,w,h,0,0,Math.PI*2);c.fillStyle=col;c.fill()}
+  function path(shape,fill,stroke,width=3){
+    const d=new Path2D(shape);
+    if(fill){c.fillStyle=fill;c.fill(d)}
+    if(stroke){c.lineWidth=width;c.strokeStyle=stroke;c.stroke(d)}
+  }
+  function grad(y,end,from,to){
+    const g=c.createLinearGradient(0,y,0,end);g.addColorStop(0,from);g.addColorStop(1,to);return g
+  }
+  function at(x,y,s,fn){c.save();c.translate(x,y);c.scale(s,s);fn();c.restore()}
+  let seed=105;
+  function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
+  rect(0,0,960,232,grad(0,221,sky,haze));
+  if(night)for(let i=0;i<60;i++)rect(rnd()*960,rnd()*115,3,3,cream);
+  oval(349,128,64,64,sun);
+  for(const [x,y,s] of [[34,108,1.1],[430,76,.72],[830,85,.6],[270,157,.42]]){
+    at(x,y,s,()=>path("M0 0Q15 -14 48 -12C55 -54 121 -50 129 -19Q157 -26 174 -7L224 0Z",cream));
+  }
+  path("M0 134L70 128L134 161L205 150L277 194L325 179L393 205L505 152L553 155L616 174L697 140L827 199L960 166V237H0Z",far);
+  path("M0 172L100 154L169 194L243 181L313 216L572 217L623 193L696 187L765 204L917 139L960 161V242H0Z",land);
+  rect(0,215,960,265,grad(215,480,water,deep));
+  for(let i=0;i<116;i++){
+    const y=218+rnd()*260,x=rnd()*960;
+    c.globalAlpha=.16+rnd()*.4;rect(x,y,6+rnd()*39,night?3:2,Math.abs(x-345)<65?cream:foam)
+  }
+  c.globalAlpha=1;
+  for(const [x,y,s] of [[545,98,1],[598,75,.7],[618,110,.48]])at(x,y,s,()=>path("M-20 1Q-9 -2 0 9Q4 0 19 -3",null,ink,3));
+  function cottage(x,y,s){
+    at(x,y,s,()=>{
+      rect(-24,-33,56,35,cream);rect(12,-33,20,35,far);
+      path("M-33 -30L-6 -54L21 -30Z",red,ink,2);
+      path("M-6 -54H18L43 -30H20Z",ink);
+      rect(-13,-18,11,20,ink);rect(16,-19,8,11,night?gold:ink)
+    })
+  }
+  function palm(x,y,s){
+    at(x,y,s,()=>{
+      path("M1 0Q-12 -40 2 -78",null,ink,6);
+      path("M2 -76Q-34 -107 -52 -66Q-34 -79 -4 -75Q-40 -69 -32 -37Q-14 -65 0 -71Q27 -66 35 -40Q46 -65 12 -78Q33 -86 56 -72Q38 -104 6 -83Q-6 -111 -29 -109Z",ink)
+    })
+  }
+  path("M-20 181Q70 155 140 198L200 238H0Z",land);
+  cottage(111,213,.83);cottage(51,218,1.2);palm(12,207,1.1);palm(165,223,.61);
+  path("M0 216L130 207L170 217L204 248H0Z",ink);
+  rect(0,244,218,5,foam);
+  // North pier and striped tower
+  oval(829,271,153,13,deep);
+  for(let x=622;x<800;x+=31)rect(x,236,8,37,ink);
+  rect(614,235,180,10,ink);rect(614,234,180,4,sun);
+  path("M710 267L752 208L890 204L927 238L960 233V277H696Z",ink);
+  path("M727 242L759 204L873 198L918 228L877 218L803 237Z",land);
+  cottage(867,218,.95);palm(929,219,.82);
+  path("M768 217L779 110H821L832 217Z",cream,ink,4);
+  path("M774 157H826L828 181H772Z",red);
+  rect(793,189,14,28,ink);rect(795,129,10,13,ink);
+  rect(774,73,52,39,ink);rect(781,79,38,26,lit?gold:far);
+  path("M766 74L800 48L834 74Z",red,ink,4);rect(797,32,6,19,ink);
+  rect(764,105,72,8,ink);
+  if(lit){
+    oval(800,92,42,42,gold+"45");oval(800,92,12,12,cream);
+    for(let i=0;i<5;i++)rect(624+31*i,228,7,6,gold)
+  }
+  // Ship, flag, and the impatient pufferfish
+  oval(145,382,121,11,deep);
+  rect(83,260,5,104,ink);path("M85 261L40 268L85 282Z",red,ink);
+  rect(97,313,72,45,cream);rect(93,305,83,10,red);
+  for(let x=107;x<160;x+=21)rect(x,322,13,18,ink);
+  path("M42 345L161 353L240 339Q221 378 196 382H74Z",red,ink,5);
+  path("M61 365H217L195 382H74Z",ink);oval(122,362,14,14,cream);oval(122,362,7,7,ink);
+  path("M13 388Q46 399 76 386T142 386T212 385T274 386",null,foam,4);
+  at(176,289,.9,()=>{
+    path("M-14 -4L-38 -19L-34 10Z",red,ink);
+    oval(0,0,24,21,ink);oval(0,0,21,18,sun);oval(4,8,16,10,cream);
+    oval(9,-4,4,5,ink);oval(21,3,5,3,red);
+    path("M-14 -14L-11 -26L8 -23L6 -16Z",red,ink,2);rect(-16,-17,30,4,ink)
+  });
+  // Mirror and beam: same anchors in both art directions.
+  oval(484,397,93,13,deep);rect(478,330,12,50,ink);
+  path("M423 375H545L532 396H437Z",red,ink,5);rect(458,375,49,19,cream);
+  const a=lit?Math.atan2(92-330,800-484)/2:.22;
+  const beam=lit?"M216 330H484L800 92":"M216 330H484L650 408";
+  path(beam,null,ink,11);path(beam,null,gold,7);path(beam,null,"#ffffed",2.5);
+  oval(216,330,12,12,ink);oval(216,330,8,8,gold);
+  at(484,330,1,()=>{
+    c.rotate(a);rect(-63,-3,126,17,ink);rect(-58,-3,116,8,foam);
+    oval(0,5,12,12,ink);oval(0,5,6,6,cream)
+  });
+  path("M434 304A55 55 0 0 1 526 292M512 293L527 294L525 279",null,cream,4);
+  if(lit)path("M748 78L756 89L749 100L740 90ZM848 60L854 70L848 81L842 70Z",cream);
+  for(const [x,y,s] of [[862,347,1],[808,324,.5],[705,416,.65],[335,266,.55]]){
+    at(x,y,s,()=>{path("M-32 0L-13 -21L13 -28L34 0Z",ink);path("M-36 0H39",null,foam,4)})
+  }
+  if(!night){
+    c.globalAlpha=.105;
+    for(let i=0;i<16000;i++)rect(rnd()*960,rnd()*480,1.4,1.4,i%2?cream:ink);
+    c.globalAlpha=1
+  }
+  for(const [id,value] of [["a",!night],["b",night],["lit",lit],["grey",grey]])$(id).setAttribute("aria-pressed",String(value));
+  $("caption").textContent=lit?"阿泡：「等等，北边那座桥上……有人在回信！」":"阿泡：「光落进水里了。那座塔还在等我们。」";
+  scene.setAttribute("aria-label","左侧邮船发出光束，经浮镜"+(lit?"照亮右岸灯塔和栈桥":"反射到水面，灯塔未亮"));
+  $("note").textContent=night?"B / 暮色像素　低分辨率试色，观察岸线和暗部轮廓。":"A / 晴湾剪纸　分层色块，观察镜面和船灯是否醒目。";
+  $("swatches").replaceChildren(...[ink,deep,water,foam,red,sun].map(col=>{const el=document.createElement("i");el.style.background=col;return el}))
+}
+$("a").onclick=()=>{night=false;render()};
+$("b").onclick=()=>{night=true;render()};
+$("lit").onclick=()=>{lit=!lit;render()};
+$("grey").onclick=()=>{grey=!grey;render()};
+render();
+</script>
+</html>
